@@ -51,7 +51,7 @@ Station geography © [OpenStreetMap contributors](https://www.openstreetmap.org/
 
 Majestic had the most recorded origins. Benniganahalli to Majestic was the largest distinct directional pair at 44,477 journeys. Review evening access at the largest origins, then collect platform and street counts before changing capacity. A second build reproduced the same report.
 
-[Machine-readable run](report.json) · Local pytest — 5 passed, 1 warning in 6.35s. Browser checks covered desktop interaction and narrow screen width.
+[Machine-readable run](report.json) · Local pytest — 5 passed with warnings treated as errors. Browser checks covered desktop interaction and narrow screen width.
 
 **Limitations** — The unofficial GTFS version is dated 5 December 2026, later than the observation period. Station points and straight segments lack surveyed accuracy. Buffers ignore barriers, service availability, entrances and population. No walking times, actual paths, train loads, live traffic or citywide mode share can be inferred.
 
