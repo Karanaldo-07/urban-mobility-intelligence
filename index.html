@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bengaluru metro atlas</title>
+    <script src="/plotly.js"></script>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f3f5f8;
+        color: #153c36;
+        font:
+          15px/1.5 "Segoe UI",
+          Arial,
+          sans-serif;
+      }
+      header {
+        color: white;
+        background: #153c36;
+      }
+      main,
+      .wrap {
+        max-width: 1280px;
+        margin: auto;
+        padding: 22px 4%;
+      }
+      .line,
+      nav,
+      .controls,
+      .kpis,
+      .charts {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .line {
+        justify-content: space-between;
+      }
+      .stamp,
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 650;
+        letter-spacing: 1.6px;
+        text-transform: uppercase;
+      }
+      .stamp {
+        opacity: 0.8;
+      }
+      h1 {
+        font-size: clamp(29px, 4vw, 42px);
+        letter-spacing: -1.2px;
+        margin: 13px 0 5px;
+      }
+      h2 {
+        font-size: 18px;
+        margin: 0 0 10px;
+      }
+      nav {
+        gap: 24px;
+      }
+      a,
+      button,
+      select,
+      input,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      button,
+      a {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      nav button {
+        padding: 9px 0;
+        border: none;
+        background: none;
+        color: #ccd4df;
+        border-bottom: 3px solid transparent;
+      }
+      nav .active {
+        color: white;
+        border-bottom-color: white;
+      }
+      header .wrap {
+        padding-bottom: 0;
+      }
+      a {
+        color: white;
+        font-size: 13px;
+      }
+      label {
+        display: grid;
+        gap: 5px;
+        font-size: 13px;
+        font-weight: 600;
+      }
+      input,
+      select,
+      textarea,
+      button {
+        background: white;
+        border: 1px solid #c3ccd6;
+        border-radius: 6px;
+        padding: 9px 12px;
+      }
+      textarea {
+        width: 100%;
+        min-height: 140px;
+      }
+      input[type="range"] {
+        width: 250px;
+        accent-color: #127163;
+      }
+      input[type="number"] {
+        width: 150px;
+      }
+      .controls {
+        margin-bottom: 18px;
+        align-items: end;
+      }
+      .card,
+      .kpi,
+      article {
+        background: white;
+        border: 1px solid #dce2ea;
+        border-radius: 12px;
+        padding: 18px;
+        min-width: 0;
+      }
+      .kpi {
+        flex: 1 1 155px;
+        border-top: 3px solid #127163;
+      }
+      .kpi b {
+        display: block;
+        font-size: 29px;
+        letter-spacing: -0.7px;
+        font-variant-numeric: tabular-nums;
+      }
+      .muted,
+      small {
+        color: #536277;
+        font-size: 13px;
+      }
+      .charts {
+        align-items: stretch;
+        margin: 16px 0;
+      }
+      .card {
+        flex: 1 1 365px;
+      }
+      .plot {
+        height: 267px;
+      }
+      article {
+        overflow: auto;
+        margin: 16px 0;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 14px;
+        white-space: nowrap;
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      th,
+      td {
+        padding: 9px 12px;
+        border-bottom: 1px solid #e5eaf0;
+      }
+      th {
+        background: #f3f6fa;
+      }
+      th:first-child,
+      td:first-child {
+        text-align: left;
+      }
+      .note {
+        border-left: 4px solid #127163;
+        padding: 10px 15px;
+        margin: 16px 0;
+        background: #fff;
+      }
+      button.go {
+        background: #127163;
+        color: white;
+        border: none;
+      }
+      output {
+        display: block;
+        padding-top: 12px;
+        white-space: pre-wrap;
+      }
+      .error {
+        color: #992e20;
+      }
+      summary {
+        cursor: pointer;
+      }
+      footer {
+        padding: 12px 0 32px;
+      }
+      nav button {
+        border-radius: 0;
+      }
+      button:focus-visible {
+        outline: 3px solid #e2a044;
+      }
+      body {
+        background: #f0f4ef;
+      }
+      header {
+        background: #153c36;
+      }
+      .wrap {
+        padding-bottom: 20px !important;
+      }
+      .map {
+        display: grid;
+        grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+        gap: 14px;
+      }
+      .card {
+        border: none;
+      }
+      .map .card {
+        padding: 14px;
+      }
+      .controls {
+        margin-top: 14px;
+      }
+      .controls label {
+        flex: 1;
+        min-width: 0;
+      }
+      select {
+        width: 100%;
+        min-width: 0;
+      }
+      .kpi {
+        border: none;
+        border-radius: 6px;
+      }
+      .origin {
+        font-size: 20px;
+        line-height: 1.2;
+      }
+      .pair {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+        padding: 8px 0;
+        border-bottom: 1px solid #dae2dd;
+      }
+      .credit,
+      .credit a {
+        color: #38574a;
+        font-size: 12px;
+      }
+      #p0 {
+        height: 465px;
+      }
+      #p1 {
+        height: 178px;
+      }
+      .key {
+        font-size: 13px;
+        color: #506756;
+      }
+      .key b {
+        margin-right: 14px;
+      }
+      .kpi b {
+        font-size: 24px;
+      }
+      h1 {
+        font-weight: 500;
+      }
+      @media (max-width: 740px) {
+        .map {
+          grid-template-columns: 1fr;
+        }
+        .controls {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+        }
+        .controls label:first-child {
+          grid-column: span 2;
+        }
+        #p0 {
+          height: 380px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="line">
+          <span class="eyebrow">Urban mobility / Namma Metro</span
+          ><a href="/report" download="metro.json">Export analysis ↓</a>
+        </div>
+        <div class="line">
+          <h1>Bengaluru metro atlas</h1>
+          <span>1–18 August 2025</span>
+        </div>
+      </div>
+    </header>
+    <main><div id="view"></div></main>
+    <script>
+      const $ = (id) => document.getElementById(id),
+        view = $("view"),
+        ink = "#153c36",
+        a = "#127163",
+        b = "#f59c42",
+        fmt = (x) => x.toLocaleString("en-US", { maximumFractionDigits: 2 }),
+        pct = (x) => (100 * x).toFixed(1) + "%",
+        esc = (x) =>
+          String(x)
+            .replaceAll("&", "&amp;")
+            .replaceAll("<", "&lt;")
+            .replaceAll(">", "&gt;");
+      const cards = (rows) =>
+        '<div class="kpis">' +
+        rows
+          .map(
+            ([name, value, hint]) =>
+              '<div class="kpi"><span class="muted">' +
+              name +
+              "</span><b>" +
+              value +
+              "</b><small>" +
+              hint +
+              "</small></div>",
+          )
+          .join("") +
+        "</div>";
+      function charts(x, y) {
+        return (
+          '<div class="charts">' +
+          [x, y]
+            .map(
+              (z, i) =>
+                '<div class="card"><h2>' +
+                z +
+                '</h2><div class="plot" id="p' +
+                i +
+                '"></div></div>',
+            )
+            .join("") +
+          "</div>"
+        );
+      }
+      function table(title, cols, rows) {
+        return (
+          "<article><h2>" +
+          title +
+          "</h2><table><thead><tr>" +
+          cols.map((c) => "<th>" + esc(c) + "</th>").join("") +
+          "</tr></thead><tbody>" +
+          rows
+            .map(
+              (r) =>
+                "<tr>" +
+                r.map((v) => "<td>" + esc(v) + "</td>").join("") +
+                "</tr>",
+            )
+            .join("") +
+          "</tbody></table></article>"
+        );
+      }
+      function plot(i, data, more = {}) {
+        Plotly.react(
+          "p" + i,
+          data,
+          {
+            font: { family: "Segoe UI, Arial", color: ink },
+            margin: { l: 52, r: 22, t: 10, b: 50 },
+            colorway: [a, b, "#64748b", "#a58134"],
+            legend: { orientation: "h", y: -0.22 },
+            yaxis: { gridcolor: "#e5eaf0", rangemode: "tozero" },
+            ...more,
+          },
+          { displayModeBar: false, responsive: true },
+        );
+      }
+      function series(name, x, y, type = "bar") {
+        return { name, x, y, type, mode: "lines+markers", marker: { size: 5 } };
+      }
+
+      async function apiCall(url, data) {
+        const r = await fetch(
+          url,
+          data
+            ? {
+                method: "POST",
+                headers:
+                  data instanceof FormData
+                    ? {}
+                    : { "Content-Type": "application/json" },
+                body: data instanceof FormData ? data : JSON.stringify(data),
+              }
+            : {},
+        );
+        if (!r.ok) {
+          let e = await r.json().catch(() => ({}));
+          throw Error(
+            typeof e.detail === "string"
+              ? e.detail
+              : "Check your input fields.",
+          );
+        }
+        return r.json();
+      }
+      async function action(id, fn) {
+        const el = $(id);
+        el.innerHTML = "Working…";
+        try {
+          await fn(el);
+        } catch (e) {
+          el.innerHTML = '<span class="error">' + esc(e.message) + "</span>";
+        }
+      }
+      let d;
+      const short = (x) =>
+        x.replace("Nadaprabhu Kempegowda Station, Majestic", "Majestic");
+      function render() {
+        view.innerHTML =
+          cards([
+            ["Recorded journeys", fmt(d.trips), "All 18 days"],
+            ["Station origins", d.stations.length, "Matched by name"],
+            ["Peak hour", d.peak + ":00", fmt(d.peak_volume) + " journeys"],
+            ["800 m buffers", d.area + " km²", "Combined area"],
+          ]) +
+          '<div class="controls"><label>Origin<select id="origin"></select></label><label>Map hour<select id="hour"><option value="all">All hours</option></select></label><label>Map layer<select id="layer"><option>Boardings</option><option>Heatmap</option><option>Clusters</option></select></label></div><div class="map"><section class="card"><div class="key"><b style="color:#683f94">━ Purple</b><b style="color:#0b7558">━ Green</b><b style="color:#ad7900">━ Yellow</b> · Click a station</div><div id="p0"></div><div class="credit">North up · UTM 43N · Simplified links from 2026 GTFS<br>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · BMRCL · Vivek Matthew · ODbL 1.0</div></section><section class="card" id="detail"></section></div><p class="muted">Areas ignore roads and barriers. Station pairs show reported endpoints. Link geometry is schematic. No live service estimates.</p>';
+        d.stations.forEach((s) =>
+          $("origin").add(new Option(short(s.name), s.name)),
+        );
+        for (let h = 0; h < 24; h++) $("hour").add(new Option(h + ":00", h));
+        $("origin").value = d.leader;
+        for (let id of ["origin", "hour", "layer"]) $(id).onchange = draw;
+        draw();
+        $("p0").on("plotly_click", (e) => {
+          let n = e.points[0].customdata;
+          if (typeof n === "string") {
+            $("origin").value = n;
+            draw();
+          }
+        });
+      }
+      function draw() {
+        const all = d.stations,
+          ref = Object.fromEntries(all.map((s) => [s.name, s])),
+          sel = ref[$("origin").value],
+          hour = $("hour").value,
+          layer = $("layer").value;
+        const vol = all.map((s) => (hour === "all" ? s.total : s.hours[+hour])),
+          x = all.map((s) => s.x / 1000),
+          y = all.map((s) => s.y / 1000);
+        let traces = [];
+        if (layer === "Heatmap")
+          traces.push({
+            type: "histogram2d",
+            x,
+            y,
+            z: vol,
+            histfunc: "sum",
+            xbins: { size: 2 },
+            ybins: { size: 2 },
+            colorscale: "YlOrRd",
+            showscale: false,
+            opacity: 0.72,
+            hoverinfo: "skip",
+          });
+        for (const [route, color] of Object.entries({
+          GREEN: "#13956f",
+          PURPLE: "#8053a8",
+          YELLOW: "#dba718",
+        })) {
+          let pairs = d.edges.filter((e) => e[0] === route);
+          const coord = (k) =>
+            pairs.flatMap(([_, u, v]) => [
+              ref[u][k] / 1000,
+              ref[v][k] / 1000,
+              null,
+            ]);
+          traces.push({
+            type: "scatter",
+            mode: "lines",
+            x: coord("x"),
+            y: coord("y"),
+            hoverinfo: "skip",
+            line: { width: 3, color },
+          });
+        }
+        traces.push({
+          type: "scatter",
+          mode: "markers",
+          x,
+          y,
+          customdata: all.map((s) => s.name),
+          text: all.map(
+            (s, i) =>
+              short(s.name) +
+              " · " +
+              fmt(vol[i]) +
+              " journeys" +
+              (layer === "Clusters"
+                ? " · " + (s.cluster < 0 ? "noise" : "cluster " + s.cluster)
+                : ""),
+          ),
+          hovertemplate: "%{text}<extra></extra>",
+          marker: {
+            size: vol.map((v) =>
+              layer === "Boardings"
+                ? 7 + 21 * Math.sqrt(v / Math.max(1, ...vol))
+                : 10,
+            ),
+            color:
+              layer === "Clusters"
+                ? all.map(
+                    (s) =>
+                      ["#8c9993", "#de6934", "#5046ac", "#19758d", "#bc3d71"][
+                        s.cluster + 1
+                      ],
+                  )
+                : "#18524c",
+            opacity: 0.8,
+            line: { color: "#fff", width: 1 },
+          },
+        });
+        const axis = {
+          showgrid: true,
+          gridcolor: "#e0eae2",
+          showticklabels: false,
+          zeroline: false,
+        };
+        plot(0, traces, {
+          showlegend: false,
+          plot_bgcolor: "#f2f7f1",
+          margin: { l: 4, r: 4, t: 6, b: 6 },
+          xaxis: axis,
+          yaxis: { ...axis, scaleanchor: "x", scaleratio: 1 },
+          shapes: [
+            {
+              type: "circle",
+              x0: sel.x / 1000 - 0.8,
+              x1: sel.x / 1000 + 0.8,
+              y0: sel.y / 1000 - 0.8,
+              y1: sel.y / 1000 + 0.8,
+              line: { color: "#eb642c", width: 3 },
+            },
+          ],
+          annotations: [
+            {
+              x: sel.x / 1000,
+              y: sel.y / 1000,
+              text: short(sel.name),
+              bgcolor: "#fff",
+              borderpad: 4,
+              ax: 0,
+              ay: -38,
+              showarrow: true,
+            },
+          ],
+        });
+        $("detail").innerHTML =
+          '<h2 class="origin">' +
+          esc(short(sel.name)) +
+          '</h2><span class="muted">' +
+          fmt(sel.total) +
+          " departures · " +
+          sel.neighbors +
+          ' overlapping catchments</span><h3>Origin demand by hour</h3><div id="p1"></div><h3>Top destinations · all hours</h3>' +
+          sel.top
+            .map(
+              ([n, v]) =>
+                '<div class="pair"><span>' +
+                esc(short(n)) +
+                "</span><b>" +
+                fmt(v) +
+                "</b></div>",
+            )
+            .join("");
+        plot(
+          1,
+          [
+            {
+              ...series(
+                "Trips",
+                sel.hours.map((x, i) => i),
+                sel.hours,
+              ),
+              marker: {
+                color: sel.hours.map((v, i) => (hour === String(i) ? b : a)),
+              },
+            },
+          ],
+          { margin: { l: 50, r: 5, t: 3, b: 27 }, xaxis: { dtick: 4 } },
+        );
+      }
+      apiCall("/report")
+        .then((x) => {
+          d = x;
+          render();
+          $("view").insertAdjacentHTML(
+            "beforeend",
+            '<span id="ready" style="display:block;width:1px;height:1px"></span>',
+          );
+        })
+        .catch((e) => {
+          $("view").textContent = e.message;
+        });
+    </script>
+  </body>
+</html>

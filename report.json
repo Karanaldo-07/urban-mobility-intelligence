@@ -1,0 +1,5413 @@
+{
+  "rows": 1273629,
+  "trips": 12059475,
+  "start": "2025-08-01",
+  "end": "2025-08-18",
+  "days": 18,
+  "omitted": 5,
+  "area": 128.9,
+  "clusters": 4,
+  "isolated": 2,
+  "peak": 19,
+  "peak_volume": 1115761,
+  "leader": "Nadaprabhu Kempegowda Station, Majestic",
+  "largest": [
+    "Benniganahalli",
+    "Nadaprabhu Kempegowda Station, Majestic",
+    44477
+  ],
+  "stations": [
+    {
+      "code": "AGPP",
+      "name": "Attiguppe",
+      "lon": 77.53358,
+      "lat": 12.961893,
+      "x": 774867.8406015728,
+      "y": 1434285.4140908804,
+      "neighbors": 2,
+      "nearest_m": 1085.9,
+      "cluster": 0,
+      "hours": [
+        37,
+        0,
+        0,
+        0,
+        5,
+        552,
+        1723,
+        5067,
+        14329,
+        23157,
+        21840,
+        11034,
+        8371,
+        7287,
+        6511,
+        5808,
+        6180,
+        6327,
+        6324,
+        6361,
+        5161,
+        3760,
+        2779,
+        938
+      ],
+      "total": 143551,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          12164
+        ],
+        [
+          "Sir M. Visvesvaraya Stn., Central College",
+          9222
+        ],
+        [
+          "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+          8918
+        ],
+        [
+          "Mahatma Gandhi Road",
+          7872
+        ],
+        [
+          "Krantivira Sangolli Rayanna Railway Station",
+          7487
+        ]
+      ]
+    },
+    {
+      "code": "BTML",
+      "name": "BTM Layout",
+      "lon": 77.608116,
+      "lat": 12.916588,
+      "x": 783010.3819961995,
+      "y": 1429352.1139237382,
+      "neighbors": 2,
+      "nearest_m": 884.7,
+      "cluster": 0,
+      "hours": [
+        66,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17,
+        384,
+        1233,
+        2424,
+        2230,
+        1851,
+        1806,
+        1700,
+        1537,
+        1488,
+        1759,
+        1912,
+        2409,
+        2451,
+        2143,
+        1764,
+        1227,
+        567
+      ],
+      "total": 28968,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          2696
+        ],
+        [
+          "Infosys Foundation Konappana Agrahara",
+          1792
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          1575
+        ],
+        [
+          "Electronic City",
+          1163
+        ],
+        [
+          "Kudlu Gate",
+          1122
+        ]
+      ]
+    },
+    {
+      "code": "BYPH",
+      "name": "Baiyappanahalli",
+      "lon": 77.65236,
+      "lat": 12.990759,
+      "x": 787729.1848720207,
+      "y": 1437611.673429001,
+      "neighbors": 1,
+      "nearest_m": 970.3,
+      "cluster": 0,
+      "hours": [
+        68,
+        0,
+        0,
+        0,
+        6,
+        1077,
+        2679,
+        7453,
+        21954,
+        37009,
+        28509,
+        14977,
+        11905,
+        11002,
+        8077,
+        8352,
+        9802,
+        12689,
+        14853,
+        16268,
+        11267,
+        7688,
+        4431,
+        1474
+      ],
+      "total": 231540,
+      "top": [
+        [
+          "Indiranagar",
+          18063
+        ],
+        [
+          "Mahatma Gandhi Road",
+          16374
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          11745
+        ],
+        [
+          "Trinity",
+          11296
+        ],
+        [
+          "Cubbon Park",
+          9483
+        ]
+      ]
+    },
+    {
+      "code": "BSNK",
+      "name": "Banashankari",
+      "lon": 77.5736,
+      "lat": 12.915221,
+      "x": 779264.2228413176,
+      "y": 1429162.897713987,
+      "neighbors": 2,
+      "nearest_m": 858.9,
+      "cluster": 0,
+      "hours": [
+        96,
+        0,
+        0,
+        0,
+        3,
+        453,
+        1481,
+        4981,
+        12731,
+        18719,
+        17980,
+        14523,
+        14804,
+        14885,
+        14399,
+        12393,
+        12876,
+        16422,
+        18659,
+        19441,
+        15105,
+        9557,
+        5693,
+        2207
+      ],
+      "total": 227408,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          27130
+        ],
+        [
+          "Yeshwantpur",
+          10503
+        ],
+        [
+          "Konanakunte Cross",
+          10053
+        ],
+        [
+          "Mantri Square Sampige Road",
+          9022
+        ],
+        [
+          "Chickpete",
+          8518
+        ]
+      ]
+    },
+    {
+      "code": "JTPM",
+      "name": "Benniganahalli",
+      "lon": 77.668465,
+      "lat": 12.996516,
+      "x": 789470.7245496516,
+      "y": 1438267.2043767036,
+      "neighbors": 1,
+      "nearest_m": 1067.2,
+      "cluster": -1,
+      "hours": [
+        364,
+        0,
+        0,
+        0,
+        58,
+        1514,
+        5315,
+        13852,
+        34436,
+        56147,
+        54002,
+        36563,
+        30151,
+        25359,
+        22014,
+        19498,
+        21813,
+        25256,
+        29721,
+        31932,
+        26278,
+        18564,
+        11682,
+        4788
+      ],
+      "total": 469307,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          44477
+        ],
+        [
+          "Indiranagar",
+          28838
+        ],
+        [
+          "Mahatma Gandhi Road",
+          23408
+        ],
+        [
+          "Cubbon Park",
+          14538
+        ],
+        [
+          "Sir M. Visvesvaraya Stn., Central College",
+          12618
+        ]
+      ]
+    },
+    {
+      "code": "HOSR",
+      "name": "Beratena Agrahara",
+      "lon": 77.65786,
+      "lat": 12.863867,
+      "x": 788472.0883875801,
+      "y": 1423571.7782758812,
+      "neighbors": 2,
+      "nearest_m": 962.1,
+      "cluster": 1,
+      "hours": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        47,
+        206,
+        306,
+        321,
+        299,
+        338,
+        341,
+        322,
+        318,
+        387,
+        407,
+        669,
+        577,
+        403,
+        209,
+        106,
+        36
+      ],
+      "total": 5303,
+      "top": [
+        [
+          "Infosys Foundation Konappana Agrahara",
+          492
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          326
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          322
+        ],
+        [
+          "Central Silk Board",
+          297
+        ],
+        [
+          "Electronic City",
+          284
+        ]
+      ]
+    },
+    {
+      "code": "HBGI",
+      "name": "Biocon Hebbagodi",
+      "lon": 77.68137,
+      "lat": 12.829033,
+      "x": 791065.5920424825,
+      "y": 1419742.3392207832,
+      "neighbors": 2,
+      "nearest_m": 1201.8,
+      "cluster": 1,
+      "hours": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        169,
+        416,
+        790,
+        1002,
+        946,
+        1098,
+        1070,
+        1028,
+        969,
+        952,
+        1071,
+        1262,
+        1274,
+        954,
+        641,
+        401,
+        131
+      ],
+      "total": 14195,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          2115
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          914
+        ],
+        [
+          "Central Silk Board",
+          807
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          576
+        ],
+        [
+          "Infosys Foundation Konappana Agrahara",
+          570
+        ]
+      ]
+    },
+    {
+      "code": "HSRL",
+      "name": "Bommanahalli",
+      "lon": 77.62648,
+      "lat": 12.910616,
+      "x": 785011.1238200553,
+      "y": 1428711.4429840082,
+      "neighbors": 2,
+      "nearest_m": 920.9,
+      "cluster": 0,
+      "hours": [
+        45,
+        0,
+        0,
+        0,
+        0,
+        7,
+        69,
+        543,
+        1563,
+        2438,
+        2213,
+        2162,
+        2000,
+        2071,
+        1856,
+        1886,
+        2051,
+        2418,
+        3003,
+        3527,
+        2966,
+        2016,
+        1313,
+        509
+      ],
+      "total": 34656,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          3478
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          2376
+        ],
+        [
+          "Infosys Foundation Konappana Agrahara",
+          1612
+        ],
+        [
+          "Electronic City",
+          1431
+        ],
+        [
+          "Ragigudda",
+          1310
+        ]
+      ]
+    },
+    {
+      "code": "SBJT",
+      "name": "Central Silk Board",
+      "lon": 77.62057,
+      "lat": 12.916582,
+      "x": 784362.6424075835,
+      "y": 1429365.251891149,
+      "neighbors": 2,
+      "nearest_m": 920.9,
+      "cluster": 0,
+      "hours": [
+        94,
+        0,
+        0,
+        0,
+        0,
+        7,
+        97,
+        517,
+        1219,
+        1911,
+        2034,
+        1912,
+        1922,
+        2001,
+        1926,
+        2022,
+        2519,
+        3151,
+        3690,
+        4534,
+        4081,
+        2595,
+        1552,
+        788
+      ],
+      "total": 38572,
+      "top": [
+        [
+          "Infosys Foundation Konappana Agrahara",
+          3035
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          2882
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          2335
+        ],
+        [
+          "Electronic City",
+          1986
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          1379
+        ]
+      ]
+    },
+    {
+      "code": "CLGA",
+      "name": "Challaghatta",
+      "lon": 77.46129,
+      "lat": 12.897354,
+      "x": 767089.37300173,
+      "y": 1427065.5864987886,
+      "neighbors": 0,
+      "nearest_m": null,
+      "cluster": -1,
+      "hours": [
+        113,
+        0,
+        0,
+        0,
+        0,
+        144,
+        620,
+        1932,
+        4607,
+        9296,
+        9402,
+        7364,
+        7311,
+        7239,
+        7394,
+        6398,
+        8072,
+        8540,
+        9728,
+        9600,
+        7149,
+        5112,
+        2737,
+        1141
+      ],
+      "total": 113899,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          14782
+        ],
+        [
+          "Benniganahalli",
+          5348
+        ],
+        [
+          "Mahatma Gandhi Road",
+          4980
+        ],
+        [
+          "Krantivira Sangolli Rayanna Railway Station",
+          4771
+        ],
+        [
+          "Indiranagar",
+          4409
+        ]
+      ]
+    },
+    {
+      "code": "CKPE",
+      "name": "Chickpete",
+      "lon": 77.574554,
+      "lat": 12.966897,
+      "x": 779310.207170994,
+      "y": 1434883.7961575624,
+      "neighbors": 4,
+      "nearest_m": 666.2,
+      "cluster": 0,
+      "hours": [
+        47,
+        0,
+        0,
+        0,
+        0,
+        110,
+        663,
+        2479,
+        5331,
+        6815,
+        6645,
+        7845,
+        11503,
+        17685,
+        23940,
+        28465,
+        28674,
+        31541,
+        30905,
+        30924,
+        26607,
+        18215,
+        5485,
+        965
+      ],
+      "total": 284844,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          26947
+        ],
+        [
+          "Mantri Square Sampige Road",
+          12675
+        ],
+        [
+          "National College",
+          11815
+        ],
+        [
+          "Jayanagar",
+          10555
+        ],
+        [
+          "Dasarahalli",
+          9671
+        ]
+      ]
+    },
+    {
+      "code": "JIDL",
+      "name": "Chikkabidarakallu",
+      "lon": 77.487915,
+      "lat": 13.052362,
+      "x": 769812.8797685957,
+      "y": 1444249.8294347671,
+      "neighbors": 2,
+      "nearest_m": 752.0,
+      "cluster": 2,
+      "hours": [
+        55,
+        0,
+        0,
+        0,
+        1,
+        191,
+        698,
+        2458,
+        6640,
+        11096,
+        9340,
+        6183,
+        4823,
+        3952,
+        3190,
+        2972,
+        3189,
+        3068,
+        3742,
+        3889,
+        2621,
+        1795,
+        1132,
+        523
+      ],
+      "total": 71558,
+      "top": [
+        [
+          "Sandal Soap Factory",
+          5449
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          4166
+        ],
+        [
+          "Yeshwantpur",
+          3976
+        ],
+        [
+          "Mantri Square Sampige Road",
+          3933
+        ],
+        [
+          "Rajajinagar",
+          3639
+        ]
+      ]
+    },
+    {
+      "code": "CBPK",
+      "name": "Cubbon Park",
+      "lon": 77.59757,
+      "lat": 12.980958,
+      "x": 781792.8750519593,
+      "y": 1436465.515797807,
+      "neighbors": 2,
+      "nearest_m": 688.9,
+      "cluster": 0,
+      "hours": [
+        139,
+        0,
+        0,
+        0,
+        3,
+        153,
+        646,
+        1910,
+        4883,
+        7274,
+        7237,
+        6367,
+        8860,
+        11054,
+        12833,
+        13715,
+        16954,
+        26944,
+        42312,
+        38098,
+        19277,
+        9176,
+        4909,
+        2175
+      ],
+      "total": 234919,
+      "top": [
+        [
+          "Indiranagar",
+          15078
+        ],
+        [
+          "Benniganahalli",
+          11705
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          11504
+        ],
+        [
+          "Krishnarajapura",
+          9408
+        ],
+        [
+          "Mahatma Gandhi Road",
+          8634
+        ]
+      ]
+    },
+    {
+      "code": "DSH",
+      "name": "Dasarahalli",
+      "lon": 77.51255,
+      "lat": 13.043261,
+      "x": 772496.0513614677,
+      "y": 1443268.866543027,
+      "neighbors": 2,
+      "nearest_m": 889.1,
+      "cluster": 2,
+      "hours": [
+        130,
+        0,
+        0,
+        0,
+        3,
+        627,
+        2062,
+        6813,
+        17767,
+        27053,
+        23803,
+        16235,
+        13661,
+        12062,
+        10256,
+        8797,
+        9328,
+        9328,
+        11143,
+        11055,
+        9329,
+        6591,
+        4278,
+        1608
+      ],
+      "total": 201929,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          18407
+        ],
+        [
+          "Sandal Soap Factory",
+          11794
+        ],
+        [
+          "Chickpete",
+          10556
+        ],
+        [
+          "Rajajinagar",
+          9995
+        ],
+        [
+          "Yeshwantpur",
+          9853
+        ]
+      ]
+    },
+    {
+      "code": "DJNR",
+      "name": "Deepanjali Nagar",
+      "lon": 77.53701,
+      "lat": 12.952058,
+      "x": 775250.9959980082,
+      "y": 1433200.5339631354,
+      "neighbors": 2,
+      "nearest_m": 950.0,
+      "cluster": 0,
+      "hours": [
+        58,
+        0,
+        0,
+        0,
+        13,
+        639,
+        1655,
+        3156,
+        6641,
+        9837,
+        9329,
+        5620,
+        4727,
+        4356,
+        3457,
+        2845,
+        2989,
+        3714,
+        3720,
+        4183,
+        3809,
+        2894,
+        2150,
+        830
+      ],
+      "total": 76622,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          6695
+        ],
+        [
+          "Benniganahalli",
+          4119
+        ],
+        [
+          "Indiranagar",
+          3551
+        ],
+        [
+          "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+          3358
+        ],
+        [
+          "Krantivira Sangolli Rayanna Railway Station",
+          3044
+        ]
+      ]
+    },
+    {
+      "code": "BMSD",
+      "name": "Delta Electronics Bommasandra",
+      "lon": 77.68835,
+      "lat": 12.819394,
+      "x": 791834.9032714998,
+      "y": 1418683.2418784574,
+      "neighbors": 1,
+      "nearest_m": 1309.0,
+      "cluster": 1,
+      "hours": [
+        29,
+        0,
+        0,
+        0,
+        0,
+        2,
+        57,
+        603,
+        2029,
+        2999,
+        3527,
+        4115,
+        4538,
+        4205,
+        3979,
+        3795,
+        3744,
+        4517,
+        5321,
+        5393,
+        4352,
+        2797,
+        1517,
+        387
+      ],
+      "total": 57906,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          7193
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          4268
+        ],
+        [
+          "Central Silk Board",
+          3238
+        ],
+        [
+          "Ragigudda",
+          2830
+        ],
+        [
+          "Bommanahalli",
+          2160
+        ]
+      ]
+    },
+    {
+      "code": "KLPK",
+      "name": "Doddakallasandra",
+      "lon": 77.55276,
+      "lat": 12.884643,
+      "x": 777035.1762766243,
+      "y": 1425755.733394237,
+      "neighbors": 2,
+      "nearest_m": 1177.8,
+      "cluster": 0,
+      "hours": [
+        23,
+        0,
+        0,
+        0,
+        0,
+        170,
+        701,
+        2605,
+        7875,
+        12799,
+        9845,
+        6604,
+        5344,
+        4918,
+        4233,
+        4260,
+        4550,
+        4468,
+        5516,
+        6067,
+        4385,
+        2857,
+        1669,
+        664
+      ],
+      "total": 89553,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          6762
+        ],
+        [
+          "Jayanagar",
+          5212
+        ],
+        [
+          "Banashankari",
+          4569
+        ],
+        [
+          "Mantri Square Sampige Road",
+          4270
+        ],
+        [
+          "South End Circle",
+          3284
+        ]
+      ]
+    },
+    {
+      "code": "VDSA",
+      "name": "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+      "lon": 77.59164,
+      "lat": 12.978742,
+      "x": 781151.6652454032,
+      "y": 1436213.677616831,
+      "neighbors": 2,
+      "nearest_m": 688.9,
+      "cluster": 0,
+      "hours": [
+        44,
+        0,
+        0,
+        0,
+        1,
+        70,
+        520,
+        1126,
+        2710,
+        4317,
+        5938,
+        6142,
+        8114,
+        11356,
+        13526,
+        12845,
+        16068,
+        27445,
+        38674,
+        28684,
+        14159,
+        7015,
+        3023,
+        831
+      ],
+      "total": 202608,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          16614
+        ],
+        [
+          "Vijayanagar",
+          13176
+        ],
+        [
+          "Sir M. Visvesvaraya Stn., Central College",
+          9331
+        ],
+        [
+          "Krantivira Sangolli Rayanna Railway Station",
+          9126
+        ],
+        [
+          "Attiguppe",
+          7814
+        ]
+      ]
+    },
+    {
+      "code": "ETCT",
+      "name": "Electronic City",
+      "lon": 77.66352,
+      "lat": 12.856505,
+      "x": 789095.2383498382,
+      "y": 1422763.2126226244,
+      "neighbors": 2,
+      "nearest_m": 1020.8,
+      "cluster": 1,
+      "hours": [
+        26,
+        0,
+        0,
+        0,
+        0,
+        2,
+        36,
+        244,
+        978,
+        1361,
+        1417,
+        1523,
+        1894,
+        2182,
+        2096,
+        1872,
+        2266,
+        2549,
+        2797,
+        2379,
+        1893,
+        1454,
+        964,
+        339
+      ],
+      "total": 28272,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          2764
+        ],
+        [
+          "Central Silk Board",
+          1964
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          1671
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          1231
+        ],
+        [
+          "Bommanahalli",
+          1216
+        ]
+      ]
+    },
+    {
+      "code": "GDCP",
+      "name": "Garudacharpalya",
+      "lon": 77.703674,
+      "lat": 12.99345,
+      "x": 793296.2935672996,
+      "y": 1437968.1306867173,
+      "neighbors": 3,
+      "nearest_m": 977.5,
+      "cluster": 3,
+      "hours": [
+        99,
+        0,
+        0,
+        0,
+        0,
+        305,
+        1325,
+        3380,
+        5750,
+        7980,
+        6828,
+        4802,
+        4572,
+        5094,
+        4576,
+        5404,
+        8219,
+        13320,
+        17813,
+        17048,
+        10003,
+        5936,
+        4452,
+        1508
+      ],
+      "total": 128414,
+      "top": [
+        [
+          "Krishnarajapura",
+          11863
+        ],
+        [
+          "Benniganahalli",
+          7751
+        ],
+        [
+          "Seetharampalya",
+          7348
+        ],
+        [
+          "Indiranagar",
+          7080
+        ],
+        [
+          "Hoodi",
+          6765
+        ]
+      ]
+    },
+    {
+      "code": "YPI",
+      "name": "Goraguntepalya",
+      "lon": 77.54085,
+      "lat": 13.028332,
+      "x": 775583.648746116,
+      "y": 1441647.0363222626,
+      "neighbors": 2,
+      "nearest_m": 979.0,
+      "cluster": 2,
+      "hours": [
+        162,
+        0,
+        0,
+        0,
+        11,
+        474,
+        1703,
+        4222,
+        8115,
+        10847,
+        9803,
+        7874,
+        7547,
+        6969,
+        6894,
+        6476,
+        7026,
+        8426,
+        12975,
+        13950,
+        8981,
+        5843,
+        4076,
+        1909
+      ],
+      "total": 134283,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          8665
+        ],
+        [
+          "Sandal Soap Factory",
+          7552
+        ],
+        [
+          "Dasarahalli",
+          6482
+        ],
+        [
+          "Rajajinagar",
+          5448
+        ],
+        [
+          "Yeshwantpur",
+          4687
+        ]
+      ]
+    },
+    {
+      "code": "HLRU",
+      "name": "Halasuru",
+      "lon": 77.626686,
+      "lat": 12.976499,
+      "x": 784958.5522539241,
+      "y": 1436004.333062916,
+      "neighbors": 2,
+      "nearest_m": 1117.7,
+      "cluster": 0,
+      "hours": [
+        44,
+        0,
+        0,
+        0,
+        3,
+        494,
+        2001,
+        5961,
+        12715,
+        21020,
+        15489,
+        10250,
+        8292,
+        7981,
+        7785,
+        6979,
+        7301,
+        8611,
+        11171,
+        11975,
+        9069,
+        6009,
+        3519,
+        1026
+      ],
+      "total": 157695,
+      "top": [
+        [
+          "Mahatma Gandhi Road",
+          21518
+        ],
+        [
+          "Benniganahalli",
+          9977
+        ],
+        [
+          "Indiranagar",
+          9522
+        ],
+        [
+          "Cubbon Park",
+          9404
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          8015
+        ]
+      ]
+    },
+    {
+      "code": "OFDC",
+      "name": "Hongasandra",
+      "lon": 77.63199,
+      "lat": 12.901695,
+      "x": 785619.558580145,
+      "y": 1427730.1049290278,
+      "neighbors": 2,
+      "nearest_m": 1154.7,
+      "cluster": 0,
+      "hours": [
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32,
+        236,
+        830,
+        1211,
+        1079,
+        1143,
+        1288,
+        1406,
+        1174,
+        1308,
+        1664,
+        1738,
+        2336,
+        2689,
+        2057,
+        1285,
+        715,
+        280
+      ],
+      "total": 22491,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          1819
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          1366
+        ],
+        [
+          "Infosys Foundation Konappana Agrahara",
+          1172
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          1171
+        ],
+        [
+          "BTM Layout",
+          1154
+        ]
+      ]
+    },
+    {
+      "code": "DKIA",
+      "name": "Hoodi",
+      "lon": 77.71133,
+      "lat": 12.988803,
+      "x": 794132.8583963001,
+      "y": 1437462.5524902698,
+      "neighbors": 3,
+      "nearest_m": 922.1,
+      "cluster": 3,
+      "hours": [
+        79,
+        0,
+        0,
+        0,
+        0,
+        163,
+        1163,
+        2634,
+        7056,
+        11373,
+        10520,
+        7448,
+        6646,
+        6189,
+        5696,
+        5511,
+        6346,
+        8834,
+        11277,
+        13125,
+        9086,
+        6455,
+        3733,
+        1198
+      ],
+      "total": 124532,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          8546
+        ],
+        [
+          "Mahatma Gandhi Road",
+          6833
+        ],
+        [
+          "Singayyanapalya",
+          6693
+        ],
+        [
+          "Indiranagar",
+          6477
+        ],
+        [
+          "Garudacharpalya",
+          6267
+        ]
+      ]
+    },
+    {
+      "code": "UWVL",
+      "name": "Hopefarm Channasandra",
+      "lon": 77.7538,
+      "lat": 12.987343,
+      "x": 798745.0610214031,
+      "y": 1437350.3870680938,
+      "neighbors": 2,
+      "nearest_m": 760.6,
+      "cluster": 3,
+      "hours": [
+        17,
+        0,
+        0,
+        0,
+        1,
+        23,
+        242,
+        822,
+        3034,
+        7587,
+        6224,
+        3452,
+        2597,
+        2107,
+        1958,
+        1887,
+        1982,
+        2375,
+        2820,
+        2923,
+        2579,
+        1568,
+        918,
+        285
+      ],
+      "total": 45401,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          2905
+        ],
+        [
+          "Mahatma Gandhi Road",
+          2495
+        ],
+        [
+          "Pattandur Agrahara",
+          2458
+        ],
+        [
+          "Sri Sathya Sai Hospital",
+          2439
+        ],
+        [
+          "Indiranagar",
+          2122
+        ]
+      ]
+    },
+    {
+      "code": "BSRD",
+      "name": "Hosa Road",
+      "lon": 77.65245,
+      "lat": 12.870749,
+      "x": 787876.6711738631,
+      "y": 1424327.4987787688,
+      "neighbors": 2,
+      "nearest_m": 962.1,
+      "cluster": 1,
+      "hours": [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        27,
+        422,
+        1695,
+        2423,
+        2288,
+        2314,
+        2587,
+        2350,
+        1719,
+        1692,
+        1809,
+        2098,
+        2384,
+        2222,
+        1692,
+        1110,
+        733,
+        227
+      ],
+      "total": 29802,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          3420
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          1656
+        ],
+        [
+          "Ragigudda",
+          1567
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          1353
+        ],
+        [
+          "Jayadeva Hospital",
+          1327
+        ]
+      ]
+    },
+    {
+      "code": "HSKR",
+      "name": "Huskur Road",
+      "lon": 77.677376,
+      "lat": 12.839157,
+      "x": 790620.1112672116,
+      "y": 1420858.5019008438,
+      "neighbors": 2,
+      "nearest_m": 1049.0,
+      "cluster": 1,
+      "hours": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        198,
+        705,
+        1022,
+        1006,
+        1131,
+        1203,
+        1291,
+        1112,
+        1156,
+        1418,
+        1599,
+        1677,
+        1897,
+        1465,
+        952,
+        647,
+        204
+      ],
+      "total": 18705,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          1501
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          1227
+        ],
+        [
+          "Central Silk Board",
+          1226
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          972
+        ],
+        [
+          "Hosa Road",
+          903
+        ]
+      ]
+    },
+    {
+      "code": "IDN",
+      "name": "Indiranagar",
+      "lon": 77.638664,
+      "lat": 12.978333,
+      "x": 786256.7262063874,
+      "y": 1436220.768396419,
+      "neighbors": 2,
+      "nearest_m": 1079.7,
+      "cluster": 0,
+      "hours": [
+        460,
+        0,
+        0,
+        0,
+        5,
+        496,
+        1764,
+        6175,
+        14402,
+        26262,
+        23318,
+        16046,
+        15435,
+        16317,
+        17271,
+        20110,
+        23777,
+        31730,
+        43074,
+        49580,
+        34936,
+        20784,
+        13126,
+        5530
+      ],
+      "total": 380598,
+      "top": [
+        [
+          "Benniganahalli",
+          27008
+        ],
+        [
+          "Mahatma Gandhi Road",
+          21667
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          18543
+        ],
+        [
+          "Krishnarajapura",
+          16475
+        ],
+        [
+          "Baiyappanahalli",
+          15815
+        ]
+      ]
+    },
+    {
+      "code": "ECTN",
+      "name": "Infosys Foundation Konappana Agrahara",
+      "lon": 77.671165,
+      "lat": 12.846413,
+      "x": 789937.1548707293,
+      "y": 1421654.6954115804,
+      "neighbors": 2,
+      "nearest_m": 1049.0,
+      "cluster": 1,
+      "hours": [
+        44,
+        0,
+        0,
+        0,
+        0,
+        1,
+        80,
+        650,
+        1727,
+        2480,
+        2538,
+        2852,
+        3139,
+        3192,
+        3148,
+        3068,
+        3787,
+        4540,
+        5270,
+        5099,
+        4024,
+        2704,
+        1800,
+        631
+      ],
+      "total": 50774,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          5288
+        ],
+        [
+          "Central Silk Board",
+          3576
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          3186
+        ],
+        [
+          "BTM Layout",
+          2159
+        ],
+        [
+          "Jayadeva Hospital",
+          2133
+        ]
+      ]
+    },
+    {
+      "code": "JLHL",
+      "name": "Jalahalli",
+      "lon": 77.51974,
+      "lat": 13.03941,
+      "x": 773280.5223159448,
+      "y": 1442850.3630051217,
+      "neighbors": 2,
+      "nearest_m": 711.7,
+      "cluster": 2,
+      "hours": [
+        89,
+        0,
+        0,
+        0,
+        9,
+        318,
+        1427,
+        3970,
+        9766,
+        14404,
+        13032,
+        10854,
+        10207,
+        9496,
+        7961,
+        7186,
+        7473,
+        8580,
+        11778,
+        11415,
+        7653,
+        5314,
+        3427,
+        1373
+      ],
+      "total": 145732,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          13124
+        ],
+        [
+          "Yeshwantpur",
+          7869
+        ],
+        [
+          "Chickpete",
+          6499
+        ],
+        [
+          "Sandal Soap Factory",
+          6414
+        ],
+        [
+          "Banashankari",
+          4967
+        ]
+      ]
+    },
+    {
+      "code": "JPN",
+      "name": "Jaya Prakash Nagar",
+      "lon": 77.57313,
+      "lat": 12.907475,
+      "x": 779221.8009917729,
+      "y": 1428305.00656748,
+      "neighbors": 2,
+      "nearest_m": 858.9,
+      "cluster": 0,
+      "hours": [
+        107,
+        0,
+        0,
+        0,
+        4,
+        516,
+        1327,
+        3974,
+        12334,
+        21161,
+        17753,
+        11392,
+        9814,
+        9069,
+        8602,
+        8167,
+        9146,
+        11078,
+        13541,
+        14672,
+        10455,
+        7403,
+        4613,
+        2087
+      ],
+      "total": 177215,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          18218
+        ],
+        [
+          "Mantri Square Sampige Road",
+          7873
+        ],
+        [
+          "Yeshwantpur",
+          7434
+        ],
+        [
+          "Konanakunte Cross",
+          7090
+        ],
+        [
+          "Chickpete",
+          6829
+        ]
+      ]
+    },
+    {
+      "code": "JDHP",
+      "name": "Jayadeva Hospital",
+      "lon": 77.59997,
+      "lat": 12.916731,
+      "x": 782125.7363269604,
+      "y": 1429358.9503213996,
+      "neighbors": 2,
+      "nearest_m": 884.7,
+      "cluster": 0,
+      "hours": [
+        56,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        307,
+        853,
+        1528,
+        1549,
+        1549,
+        1711,
+        1917,
+        1988,
+        2204,
+        2862,
+        3423,
+        3909,
+        4989,
+        3432,
+        1951,
+        1165,
+        512
+      ],
+      "total": 35917,
+      "top": [
+        [
+          "Delta Electronics Bommasandra",
+          2555
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          2550
+        ],
+        [
+          "Infosys Foundation Konappana Agrahara",
+          2033
+        ],
+        [
+          "Bommanahalli",
+          1566
+        ],
+        [
+          "Central Silk Board",
+          1390
+        ]
+      ]
+    },
+    {
+      "code": "JYN",
+      "name": "Jayanagar",
+      "lon": 77.58015,
+      "lat": 12.929507,
+      "x": 779959.4704049539,
+      "y": 1430751.3295833727,
+      "neighbors": 2,
+      "nearest_m": 877.4,
+      "cluster": 0,
+      "hours": [
+        97,
+        0,
+        0,
+        0,
+        4,
+        304,
+        856,
+        2891,
+        7232,
+        11361,
+        11297,
+        9971,
+        11758,
+        13097,
+        16485,
+        15857,
+        18909,
+        23944,
+        24390,
+        26300,
+        19840,
+        12981,
+        7404,
+        2303
+      ],
+      "total": 237281,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          20891
+        ],
+        [
+          "Mantri Square Sampige Road",
+          12099
+        ],
+        [
+          "Konanakunte Cross",
+          10837
+        ],
+        [
+          "Chickpete",
+          9525
+        ],
+        [
+          "Rajajinagar",
+          8283
+        ]
+      ]
+    },
+    {
+      "code": "BGUC",
+      "name": "Jnanabharathi",
+      "lon": 77.512405,
+      "lat": 12.935436,
+      "x": 772598.0192313978,
+      "y": 1431334.3779525075,
+      "neighbors": 2,
+      "nearest_m": 800.3,
+      "cluster": 0,
+      "hours": [
+        27,
+        0,
+        0,
+        0,
+        1,
+        127,
+        627,
+        2175,
+        6083,
+        10480,
+        10873,
+        6174,
+        5352,
+        4338,
+        3505,
+        3305,
+        3275,
+        3624,
+        3707,
+        3119,
+        2470,
+        1744,
+        1380,
+        561
+      ],
+      "total": 72947,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          6914
+        ],
+        [
+          "Benniganahalli",
+          4700
+        ],
+        [
+          "Sir M. Visvesvaraya Stn., Central College",
+          4060
+        ],
+        [
+          "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+          3859
+        ],
+        [
+          "Mahatma Gandhi Road",
+          3714
+        ]
+      ]
+    },
+    {
+      "code": "KDGD",
+      "name": "Kadugodi Tree Park",
+      "lon": 77.74701,
+      "lat": 12.98565,
+      "x": 798009.9592427608,
+      "y": 1437155.0114579166,
+      "neighbors": 2,
+      "nearest_m": 760.6,
+      "cluster": 3,
+      "hours": [
+        98,
+        0,
+        0,
+        0,
+        2,
+        296,
+        1850,
+        4364,
+        14951,
+        27769,
+        28195,
+        19170,
+        12571,
+        12125,
+        10492,
+        8316,
+        8570,
+        10161,
+        11171,
+        11375,
+        10492,
+        8190,
+        5417,
+        1770
+      ],
+      "total": 207345,
+      "top": [
+        [
+          "Sri Sathya Sai Hospital",
+          34924
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          15569
+        ],
+        [
+          "Pattandur Agrahara",
+          15112
+        ],
+        [
+          "Mahatma Gandhi Road",
+          8568
+        ],
+        [
+          "Benniganahalli",
+          8144
+        ]
+      ]
+    },
+    {
+      "code": "KGIT",
+      "name": "Kengeri",
+      "lon": 77.47658,
+      "lat": 12.90791,
+      "x": 768738.2333933932,
+      "y": 1428249.8926745558,
+      "neighbors": 1,
+      "nearest_m": 1435.8,
+      "cluster": -1,
+      "hours": [
+        170,
+        0,
+        0,
+        0,
+        0,
+        137,
+        650,
+        2466,
+        7054,
+        12240,
+        12738,
+        7915,
+        6294,
+        5110,
+        4314,
+        4058,
+        4616,
+        5528,
+        6211,
+        7145,
+        6245,
+        4467,
+        3865,
+        2174
+      ],
+      "total": 103397,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          8463
+        ],
+        [
+          "Benniganahalli",
+          5838
+        ],
+        [
+          "Indiranagar",
+          5084
+        ],
+        [
+          "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+          4438
+        ],
+        [
+          "Krishnarajapura",
+          4384
+        ]
+      ]
+    },
+    {
+      "code": "MLSD",
+      "name": "Kengeri Bus Terminal",
+      "lon": 77.487854,
+      "lat": 12.914689,
+      "x": 769955.0071612615,
+      "y": 1429012.0460851216,
+      "neighbors": 2,
+      "nearest_m": 1435.8,
+      "cluster": -1,
+      "hours": [
+        141,
+        0,
+        0,
+        0,
+        4,
+        255,
+        1234,
+        3470,
+        9486,
+        13746,
+        13179,
+        9690,
+        9003,
+        8003,
+        7135,
+        6097,
+        6425,
+        7424,
+        7727,
+        7185,
+        6226,
+        5388,
+        3665,
+        1528
+      ],
+      "total": 127011,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          15877
+        ],
+        [
+          "Benniganahalli",
+          7794
+        ],
+        [
+          "Indiranagar",
+          4981
+        ],
+        [
+          "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+          4739
+        ],
+        [
+          "Vijayanagar",
+          4282
+        ]
+      ]
+    },
+    {
+      "code": "APRC",
+      "name": "Konanakunte Cross",
+      "lon": 77.56267,
+      "lat": 12.888967,
+      "x": 778106.5188115299,
+      "y": 1426245.0573668727,
+      "neighbors": 2,
+      "nearest_m": 1126.6,
+      "cluster": 0,
+      "hours": [
+        108,
+        0,
+        0,
+        0,
+        2,
+        451,
+        1530,
+        5200,
+        14119,
+        21394,
+        20216,
+        14754,
+        12634,
+        11940,
+        11721,
+        11607,
+        13468,
+        14220,
+        15597,
+        16316,
+        14395,
+        10816,
+        10222,
+        3759
+      ],
+      "total": 224469,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          23108
+        ],
+        [
+          "Jayanagar",
+          10719
+        ],
+        [
+          "Banashankari",
+          9611
+        ],
+        [
+          "Yeshwantpur",
+          9020
+        ],
+        [
+          "Chickpete",
+          8386
+        ]
+      ]
+    },
+    {
+      "code": "BRCS",
+      "name": "Krantivira Sangolli Rayanna Railway Station",
+      "lon": 77.56538,
+      "lat": 12.975877,
+      "x": 778304.3312252366,
+      "y": 1435867.729964877,
+      "neighbors": 3,
+      "nearest_m": 814.0,
+      "cluster": 0,
+      "hours": [
+        226,
+        0,
+        0,
+        0,
+        78,
+        3117,
+        7607,
+        14065,
+        19370,
+        23543,
+        20872,
+        12439,
+        10919,
+        9601,
+        10704,
+        7170,
+        7756,
+        10232,
+        14559,
+        13216,
+        9331,
+        11336,
+        8224,
+        4348
+      ],
+      "total": 218713,
+      "top": [
+        [
+          "Sir M. Visvesvaraya Stn., Central College",
+          10019
+        ],
+        [
+          "Indiranagar",
+          9781
+        ],
+        [
+          "Benniganahalli",
+          9699
+        ],
+        [
+          "Krishnarajapura",
+          8674
+        ],
+        [
+          "Vijayanagar",
+          7969
+        ]
+      ]
+    },
+    {
+      "code": "KRMT",
+      "name": "Krishna Rajendra Market",
+      "lon": 77.57466,
+      "lat": 12.960879,
+      "x": 779328.4336156836,
+      "y": 1434217.797357522,
+      "neighbors": 2,
+      "nearest_m": 666.2,
+      "cluster": 0,
+      "hours": [
+        83,
+        0,
+        0,
+        0,
+        7,
+        525,
+        1957,
+        3855,
+        6714,
+        8651,
+        7668,
+        7094,
+        8790,
+        10745,
+        11418,
+        12134,
+        15361,
+        15210,
+        15739,
+        15139,
+        13343,
+        8038,
+        3904,
+        1349
+      ],
+      "total": 167724,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          20232
+        ],
+        [
+          "Mantri Square Sampige Road",
+          7057
+        ],
+        [
+          "Dasarahalli",
+          6699
+        ],
+        [
+          "Konanakunte Cross",
+          5205
+        ],
+        [
+          "Jayanagar",
+          4962
+        ]
+      ]
+    },
+    {
+      "code": "KRAM",
+      "name": "Krishnarajapura",
+      "lon": 77.67767,
+      "lat": 12.999902,
+      "x": 790465.9822188313,
+      "y": 1438652.5110369665,
+      "neighbors": 1,
+      "nearest_m": 1067.2,
+      "cluster": -1,
+      "hours": [
+        195,
+        0,
+        1,
+        0,
+        64,
+        1246,
+        4226,
+        9487,
+        22331,
+        35384,
+        32524,
+        22110,
+        21128,
+        18100,
+        14076,
+        13728,
+        17826,
+        22580,
+        23394,
+        21999,
+        18833,
+        15463,
+        9235,
+        3566
+      ],
+      "total": 327496,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          23402
+        ],
+        [
+          "Indiranagar",
+          15983
+        ],
+        [
+          "Mahatma Gandhi Road",
+          15307
+        ],
+        [
+          "Garudacharpalya",
+          11982
+        ],
+        [
+          "Cubbon Park",
+          11757
+        ]
+      ]
+    },
+    {
+      "code": "MSRN",
+      "name": "Kudlu Gate",
+      "lon": 77.63921,
+      "lat": 12.889926,
+      "x": 786416.9659504357,
+      "y": 1426435.4315817377,
+      "neighbors": 2,
+      "nearest_m": 1179.4,
+      "cluster": 1,
+      "hours": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        1,
+        29,
+        336,
+        1216,
+        1827,
+        1877,
+        1743,
+        1945,
+        1781,
+        1763,
+        1532,
+        1891,
+        2115,
+        2514,
+        3480,
+        2512,
+        1409,
+        866,
+        258
+      ],
+      "total": 29101,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          2721
+        ],
+        [
+          "BTM Layout",
+          1627
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          1445
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          1434
+        ],
+        [
+          "Central Silk Board",
+          1243
+        ]
+      ]
+    },
+    {
+      "code": "KDNH",
+      "name": "Kundalahalli",
+      "lon": 77.71556,
+      "lat": 12.977594,
+      "x": 794605.2743315536,
+      "y": 1436226.623415613,
+      "neighbors": 4,
+      "nearest_m": 819.3,
+      "cluster": 3,
+      "hours": [
+        75,
+        0,
+        0,
+        0,
+        0,
+        111,
+        841,
+        1556,
+        3247,
+        4871,
+        5008,
+        4491,
+        4834,
+        5276,
+        6114,
+        8270,
+        12845,
+        18979,
+        19797,
+        16885,
+        11289,
+        6798,
+        4001,
+        1356
+      ],
+      "total": 136644,
+      "top": [
+        [
+          "Benniganahalli",
+          11120
+        ],
+        [
+          "Krishnarajapura",
+          7822
+        ],
+        [
+          "Kadugodi Tree Park",
+          7141
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          6831
+        ],
+        [
+          "Singayyanapalya",
+          6607
+        ]
+      ]
+    },
+    {
+      "code": "LBGH",
+      "name": "Lalbagh",
+      "lon": 77.58002,
+      "lat": 12.946526,
+      "x": 779926.3505924861,
+      "y": 1432634.9750506927,
+      "neighbors": 2,
+      "nearest_m": 817.6,
+      "cluster": 0,
+      "hours": [
+        45,
+        0,
+        0,
+        0,
+        1,
+        135,
+        489,
+        1421,
+        3483,
+        4819,
+        4616,
+        4402,
+        6266,
+        8674,
+        10963,
+        12149,
+        14622,
+        17282,
+        20621,
+        21319,
+        11236,
+        4374,
+        2078,
+        819
+      ],
+      "total": 149814,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          13391
+        ],
+        [
+          "Konanakunte Cross",
+          5773
+        ],
+        [
+          "Mantri Square Sampige Road",
+          5481
+        ],
+        [
+          "Banashankari",
+          4535
+        ],
+        [
+          "Dasarahalli",
+          4436
+        ]
+      ]
+    },
+    {
+      "code": "BIET",
+      "name": "Madavara",
+      "lon": 77.47281,
+      "lat": 13.057421,
+      "x": 768168.3667305168,
+      "y": 1444793.724038212,
+      "neighbors": 0,
+      "nearest_m": null,
+      "cluster": -1,
+      "hours": [
+        448,
+        0,
+        0,
+        0,
+        3,
+        168,
+        912,
+        3136,
+        8772,
+        14943,
+        13858,
+        10837,
+        8932,
+        7543,
+        6675,
+        6105,
+        6637,
+        7152,
+        8408,
+        9177,
+        7257,
+        5199,
+        3848,
+        2162
+      ],
+      "total": 132172,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          12734
+        ],
+        [
+          "Chickpete",
+          6962
+        ],
+        [
+          "Yeshwantpur",
+          6145
+        ],
+        [
+          "Rajajinagar",
+          5430
+        ],
+        [
+          "Mantri Square Sampige Road",
+          5034
+        ]
+      ]
+    },
+    {
+      "code": "MIRD",
+      "name": "Magadi Road",
+      "lon": 77.55535,
+      "lat": 12.975632,
+      "x": 777215.8473138362,
+      "y": 1435829.67998304,
+      "neighbors": 2,
+      "nearest_m": 1066.6,
+      "cluster": 0,
+      "hours": [
+        41,
+        0,
+        0,
+        0,
+        9,
+        579,
+        1673,
+        4802,
+        10904,
+        19921,
+        19806,
+        10226,
+        7129,
+        6610,
+        5648,
+        5006,
+        5741,
+        6108,
+        6419,
+        6608,
+        4934,
+        3191,
+        2504,
+        969
+      ],
+      "total": 128828,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          10148
+        ],
+        [
+          "Sir M. Visvesvaraya Stn., Central College",
+          9926
+        ],
+        [
+          "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+          7692
+        ],
+        [
+          "Mahatma Gandhi Road",
+          6698
+        ],
+        [
+          "Benniganahalli",
+          5849
+        ]
+      ]
+    },
+    {
+      "code": "KVPR",
+      "name": "Mahakavi Kuvempu Road",
+      "lon": 77.5569,
+      "lat": 12.99853,
+      "x": 777358.6639700899,
+      "y": 1438365.8512457237,
+      "neighbors": 3,
+      "nearest_m": 718.3,
+      "cluster": 2,
+      "hours": [
+        34,
+        0,
+        0,
+        0,
+        1,
+        371,
+        891,
+        3107,
+        8260,
+        13881,
+        11664,
+        7168,
+        5783,
+        5155,
+        4463,
+        4204,
+        4612,
+        4645,
+        5206,
+        5546,
+        4170,
+        2793,
+        1680,
+        567
+      ],
+      "total": 94201,
+      "top": [
+        [
+          "Chickpete",
+          6387
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          5516
+        ],
+        [
+          "Mantri Square Sampige Road",
+          4673
+        ],
+        [
+          "National College",
+          4240
+        ],
+        [
+          "Yeshwantpur",
+          3541
+        ]
+      ]
+    },
+    {
+      "code": "MHLI",
+      "name": "Mahalakshmi",
+      "lon": 77.548805,
+      "lat": 13.008047,
+      "x": 776469.4860095228,
+      "y": 1439410.4322703776,
+      "neighbors": 3,
+      "nearest_m": 837.8,
+      "cluster": 2,
+      "hours": [
+        255,
+        0,
+        0,
+        0,
+        1,
+        385,
+        1355,
+        4339,
+        10452,
+        18024,
+        16205,
+        12021,
+        11620,
+        13235,
+        14132,
+        13089,
+        12781,
+        13257,
+        15435,
+        15658,
+        12463,
+        10009,
+        5425,
+        2082
+      ],
+      "total": 202223,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          16998
+        ],
+        [
+          "Chickpete",
+          10155
+        ],
+        [
+          "Mantri Square Sampige Road",
+          9473
+        ],
+        [
+          "Yeshwantpur",
+          6624
+        ],
+        [
+          "Banashankari",
+          6376
+        ]
+      ]
+    },
+    {
+      "code": "MAGR",
+      "name": "Mahatma Gandhi Road",
+      "lon": 77.60679,
+      "lat": 12.975526,
+      "x": 782799.8626064758,
+      "y": 1435874.466721555,
+      "neighbors": 2,
+      "nearest_m": 1144.6,
+      "cluster": 0,
+      "hours": [
+        1279,
+        0,
+        0,
+        0,
+        5,
+        152,
+        689,
+        1417,
+        4006,
+        6357,
+        7059,
+        9213,
+        11979,
+        16454,
+        17658,
+        22056,
+        26943,
+        36212,
+        50031,
+        56921,
+        41745,
+        28985,
+        20905,
+        12303
+      ],
+      "total": 372369,
+      "top": [
+        [
+          "Indiranagar",
+          24365
+        ],
+        [
+          "Benniganahalli",
+          23641
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          22222
+        ],
+        [
+          "Halasuru",
+          20876
+        ],
+        [
+          "Krishnarajapura",
+          15787
+        ]
+      ]
+    },
+    {
+      "code": "MNJN",
+      "name": "Manjunathanagara",
+      "lon": 77.494446,
+      "lat": 13.05009,
+      "x": 770524.040898986,
+      "y": 1444005.3244797627,
+      "neighbors": 2,
+      "nearest_m": 662.1,
+      "cluster": 2,
+      "hours": [
+        52,
+        0,
+        0,
+        0,
+        0,
+        98,
+        276,
+        758,
+        2363,
+        2817,
+        2269,
+        1671,
+        1450,
+        1152,
+        908,
+        857,
+        908,
+        1018,
+        1324,
+        1534,
+        1119,
+        980,
+        662,
+        298
+      ],
+      "total": 22514,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          1871
+        ],
+        [
+          "Chickpete",
+          1184
+        ],
+        [
+          "Madavara",
+          1169
+        ],
+        [
+          "Goraguntepalya",
+          1154
+        ],
+        [
+          "Yeshwantpur",
+          1151
+        ]
+      ]
+    },
+    {
+      "code": "SPGD",
+      "name": "Mantri Square Sampige Road",
+      "lon": 77.57073,
+      "lat": 12.990463,
+      "x": 778868.7910410925,
+      "y": 1437488.0579423578,
+      "neighbors": 1,
+      "nearest_m": 1058.0,
+      "cluster": 2,
+      "hours": [
+        180,
+        0,
+        0,
+        0,
+        3,
+        300,
+        1113,
+        3894,
+        10230,
+        16101,
+        15043,
+        11333,
+        12874,
+        15919,
+        18537,
+        18196,
+        20426,
+        25960,
+        30653,
+        32968,
+        26461,
+        17745,
+        13324,
+        3879
+      ],
+      "total": 295139,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          17347
+        ],
+        [
+          "National College",
+          15123
+        ],
+        [
+          "Chickpete",
+          13100
+        ],
+        [
+          "Jayanagar",
+          12178
+        ],
+        [
+          "Banashankari",
+          9596
+        ]
+      ]
+    },
+    {
+      "code": "MYRD",
+      "name": "Mysore Road",
+      "lon": 77.53016,
+      "lat": 12.946718,
+      "x": 774513.2248392671,
+      "y": 1432602.10889965,
+      "neighbors": 3,
+      "nearest_m": 782.3,
+      "cluster": 0,
+      "hours": [
+        45,
+        0,
+        0,
+        0,
+        1,
+        181,
+        690,
+        2689,
+        8534,
+        17510,
+        17479,
+        8557,
+        5798,
+        4861,
+        5262,
+        4317,
+        4891,
+        5478,
+        5355,
+        4608,
+        3760,
+        2529,
+        1879,
+        663
+      ],
+      "total": 105087,
+      "top": [
+        [
+          "Indiranagar",
+          7237
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          5943
+        ],
+        [
+          "Benniganahalli",
+          5709
+        ],
+        [
+          "Pattandur Agrahara",
+          4982
+        ],
+        [
+          "Mahatma Gandhi Road",
+          4626
+        ]
+      ]
+    },
+    {
+      "code": "KGWA",
+      "name": "Nadaprabhu Kempegowda Station, Majestic",
+      "lon": 77.572876,
+      "lat": 12.975708,
+      "x": 779118.215185813,
+      "y": 1435857.2220222978,
+      "neighbors": 3,
+      "nearest_m": 814.0,
+      "cluster": 0,
+      "hours": [
+        1282,
+        0,
+        0,
+        0,
+        586,
+        8829,
+        16209,
+        28101,
+        33900,
+        41417,
+        38472,
+        34705,
+        35608,
+        34777,
+        35296,
+        32153,
+        34456,
+        41477,
+        46372,
+        48252,
+        41982,
+        34383,
+        24559,
+        13240
+      ],
+      "total": 626056,
+      "top": [
+        [
+          "Benniganahalli",
+          23921
+        ],
+        [
+          "Yeshwantpur",
+          22513
+        ],
+        [
+          "Chickpete",
+          21425
+        ],
+        [
+          "Banashankari",
+          19409
+        ],
+        [
+          "Mahatma Gandhi Road",
+          17607
+        ]
+      ]
+    },
+    {
+      "code": "NGSA",
+      "name": "Nagasandra",
+      "lon": 77.500145,
+      "lat": 13.047954,
+      "x": 771144.7857608178,
+      "y": 1443774.9982048601,
+      "neighbors": 3,
+      "nearest_m": 662.1,
+      "cluster": 2,
+      "hours": [
+        389,
+        0,
+        0,
+        0,
+        4,
+        306,
+        1186,
+        4747,
+        14261,
+        23577,
+        20554,
+        12350,
+        10096,
+        8985,
+        8765,
+        8948,
+        10255,
+        12976,
+        14435,
+        14085,
+        11210,
+        8192,
+        5699,
+        2699
+      ],
+      "total": 193719,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          10973
+        ],
+        [
+          "Sandal Soap Factory",
+          10691
+        ],
+        [
+          "Rajajinagar",
+          8491
+        ],
+        [
+          "Mantri Square Sampige Road",
+          7743
+        ],
+        [
+          "Yeshwantpur",
+          7509
+        ]
+      ]
+    },
+    {
+      "code": "VDHP",
+      "name": "Nallurahalli",
+      "lon": 77.724884,
+      "lat": 12.976641,
+      "x": 795618.6321803653,
+      "y": 1436131.9274843072,
+      "neighbors": 2,
+      "nearest_m": 580.8,
+      "cluster": 3,
+      "hours": [
+        81,
+        0,
+        0,
+        0,
+        1,
+        92,
+        604,
+        1516,
+        3244,
+        5245,
+        5195,
+        4375,
+        4866,
+        6181,
+        6536,
+        7327,
+        12548,
+        16519,
+        19385,
+        17907,
+        12715,
+        7421,
+        4128,
+        1294
+      ],
+      "total": 137180,
+      "top": [
+        [
+          "Whitefield (Kadugodi)",
+          10648
+        ],
+        [
+          "Benniganahalli",
+          10097
+        ],
+        [
+          "Krishnarajapura",
+          9552
+        ],
+        [
+          "Kadugodi Tree Park",
+          7634
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          6585
+        ]
+      ]
+    },
+    {
+      "code": "NLC",
+      "name": "National College",
+      "lon": 77.57369,
+      "lat": 12.950527,
+      "x": 779234.6802035347,
+      "y": 1433070.90416458,
+      "neighbors": 3,
+      "nearest_m": 817.6,
+      "cluster": 0,
+      "hours": [
+        73,
+        0,
+        0,
+        0,
+        1,
+        186,
+        836,
+        3271,
+        9045,
+        13778,
+        14542,
+        12148,
+        12253,
+        14211,
+        15651,
+        15270,
+        15881,
+        16604,
+        16674,
+        17197,
+        12164,
+        8098,
+        4403,
+        1236
+      ],
+      "total": 203522,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          15459
+        ],
+        [
+          "Mantri Square Sampige Road",
+          14509
+        ],
+        [
+          "Chickpete",
+          12408
+        ],
+        [
+          "Konanakunte Cross",
+          6521
+        ],
+        [
+          "Rajajinagar",
+          6133
+        ]
+      ]
+    },
+    {
+      "code": "NYHM",
+      "name": "Pantharapalya - Nayandahalli",
+      "lon": 77.525116,
+      "lat": 12.941671,
+      "x": 773971.1660503142,
+      "y": 1432038.075550665,
+      "neighbors": 3,
+      "nearest_m": 782.3,
+      "cluster": 0,
+      "hours": [
+        32,
+        0,
+        0,
+        0,
+        2,
+        85,
+        321,
+        1048,
+        2765,
+        3793,
+        3152,
+        2307,
+        2359,
+        2206,
+        2109,
+        1971,
+        2304,
+        2634,
+        2838,
+        3207,
+        2630,
+        1733,
+        1395,
+        639
+      ],
+      "total": 39530,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          2810
+        ],
+        [
+          "Kengeri Bus Terminal",
+          2188
+        ],
+        [
+          "Vijayanagar",
+          2157
+        ],
+        [
+          "Challaghatta",
+          1953
+        ],
+        [
+          "Pattanagere",
+          1871
+        ]
+      ]
+    },
+    {
+      "code": "PATG",
+      "name": "Pattanagere",
+      "lon": 77.49835,
+      "lat": 12.92425,
+      "x": 771084.2492094969,
+      "y": 1430081.3554507776,
+      "neighbors": 1,
+      "nearest_m": 1555.2,
+      "cluster": -1,
+      "hours": [
+        48,
+        0,
+        0,
+        0,
+        0,
+        294,
+        685,
+        1786,
+        4835,
+        9172,
+        8151,
+        5304,
+        4986,
+        7206,
+        6978,
+        5634,
+        7957,
+        9979,
+        9020,
+        6596,
+        3688,
+        2340,
+        1580,
+        627
+      ],
+      "total": 96866,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          7087
+        ],
+        [
+          "Indiranagar",
+          4314
+        ],
+        [
+          "Mahatma Gandhi Road",
+          4186
+        ],
+        [
+          "Vijayanagar",
+          4037
+        ],
+        [
+          "Benniganahalli",
+          3712
+        ]
+      ]
+    },
+    {
+      "code": "ITPL",
+      "name": "Pattandur Agrahara",
+      "lon": 77.73777,
+      "lat": 12.987639,
+      "x": 797004.4976591388,
+      "y": 1437364.3976904016,
+      "neighbors": 2,
+      "nearest_m": 1027.0,
+      "cluster": 3,
+      "hours": [
+        228,
+        0,
+        0,
+        0,
+        0,
+        51,
+        663,
+        1113,
+        2439,
+        3442,
+        3828,
+        4299,
+        5233,
+        6941,
+        7975,
+        9563,
+        14814,
+        22726,
+        27891,
+        27363,
+        19543,
+        11596,
+        6890,
+        2724
+      ],
+      "total": 179322,
+      "top": [
+        [
+          "Kadugodi Tree Park",
+          18537
+        ],
+        [
+          "Whitefield (Kadugodi)",
+          12716
+        ],
+        [
+          "Krishnarajapura",
+          10371
+        ],
+        [
+          "Benniganahalli",
+          9999
+        ],
+        [
+          "Indiranagar",
+          6215
+        ]
+      ]
+    },
+    {
+      "code": "PEYA",
+      "name": "Peenya",
+      "lon": 77.5332,
+      "lat": 13.033019,
+      "x": 774748.2555842844,
+      "y": 1442157.520901256,
+      "neighbors": 2,
+      "nearest_m": 913.0,
+      "cluster": 2,
+      "hours": [
+        54,
+        0,
+        0,
+        0,
+        0,
+        93,
+        546,
+        1757,
+        5061,
+        8402,
+        7857,
+        5009,
+        3864,
+        3204,
+        2843,
+        2649,
+        3109,
+        4601,
+        6345,
+        5912,
+        3568,
+        1940,
+        1186,
+        484
+      ],
+      "total": 68484,
+      "top": [
+        [
+          "Sandal Soap Factory",
+          3661
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          3105
+        ],
+        [
+          "Jayanagar",
+          2755
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          2268
+        ],
+        [
+          "Chickpete",
+          2222
+        ]
+      ]
+    },
+    {
+      "code": "PYID",
+      "name": "Peenya Industry",
+      "lon": 77.52549,
+      "lat": 13.036318,
+      "x": 773907.9137338836,
+      "y": 1442514.3313321802,
+      "neighbors": 2,
+      "nearest_m": 711.7,
+      "cluster": 2,
+      "hours": [
+        10,
+        0,
+        0,
+        0,
+        1,
+        42,
+        323,
+        884,
+        2864,
+        4394,
+        3808,
+        2589,
+        2069,
+        1854,
+        1738,
+        1489,
+        1660,
+        2869,
+        4732,
+        3598,
+        1824,
+        894,
+        635,
+        215
+      ],
+      "total": 38492,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          2190
+        ],
+        [
+          "Rajajinagar",
+          1778
+        ],
+        [
+          "Chickpete",
+          1704
+        ],
+        [
+          "Sandal Soap Factory",
+          1619
+        ],
+        [
+          "Yeshwantpur",
+          1593
+        ]
+      ]
+    },
+    {
+      "code": "RGDT",
+      "name": "Ragigudda",
+      "lon": 77.5883,
+      "lat": 12.917081,
+      "x": 780858.23698055,
+      "y": 1429384.8579877573,
+      "neighbors": 2,
+      "nearest_m": 1010.8,
+      "cluster": 0,
+      "hours": [
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        173,
+        541,
+        901,
+        922,
+        1034,
+        1389,
+        1612,
+        1632,
+        1834,
+        1922,
+        1766,
+        1880,
+        2407,
+        2033,
+        1433,
+        975,
+        362
+      ],
+      "total": 22879,
+      "top": [
+        [
+          "Delta Electronics Bommasandra",
+          2843
+        ],
+        [
+          "Infosys Foundation Konappana Agrahara",
+          1599
+        ],
+        [
+          "Hosa Road",
+          1474
+        ],
+        [
+          "Bommanahalli",
+          1304
+        ],
+        [
+          "Kudlu Gate",
+          1173
+        ]
+      ]
+    },
+    {
+      "code": "RJNR",
+      "name": "Rajajinagar",
+      "lon": 77.54966,
+      "lat": 13.000525,
+      "x": 776570.6261203998,
+      "y": 1438578.7865982922,
+      "neighbors": 3,
+      "nearest_m": 816.3,
+      "cluster": 2,
+      "hours": [
+        94,
+        0,
+        0,
+        0,
+        7,
+        469,
+        1438,
+        5010,
+        13472,
+        21106,
+        18245,
+        12895,
+        11475,
+        10594,
+        10943,
+        9782,
+        10470,
+        12215,
+        13428,
+        14493,
+        10149,
+        6410,
+        3865,
+        1531
+      ],
+      "total": 188091,
+      "top": [
+        [
+          "Dasarahalli",
+          9443
+        ],
+        [
+          "Chickpete",
+          9204
+        ],
+        [
+          "Yeshwantpur",
+          8508
+        ],
+        [
+          "Jayanagar",
+          8301
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          8243
+        ]
+      ]
+    },
+    {
+      "code": "RRRN",
+      "name": "Rajarajeshwari Nagar",
+      "lon": 77.51968,
+      "lat": 12.9366,
+      "x": 773386.5540805976,
+      "y": 1431470.981466243,
+      "neighbors": 3,
+      "nearest_m": 800.3,
+      "cluster": 0,
+      "hours": [
+        70,
+        0,
+        0,
+        0,
+        0,
+        170,
+        875,
+        2610,
+        7351,
+        12441,
+        12168,
+        7803,
+        6276,
+        5766,
+        5750,
+        4672,
+        5174,
+        5889,
+        6082,
+        5930,
+        5093,
+        3387,
+        2809,
+        1040
+      ],
+      "total": 101356,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          7615
+        ],
+        [
+          "Indiranagar",
+          5859
+        ],
+        [
+          "Mahatma Gandhi Road",
+          5458
+        ],
+        [
+          "Benniganahalli",
+          4512
+        ],
+        [
+          "Krantivira Sangolli Rayanna Railway Station",
+          4421
+        ]
+      ]
+    },
+    {
+      "code": "RVR",
+      "name": "Rashtreeya Vidyalaya Road",
+      "lon": 77.5802,
+      "lat": 12.921581,
+      "x": 779973.7423547815,
+      "y": 1429874.077046113,
+      "neighbors": 3,
+      "nearest_m": 877.4,
+      "cluster": 0,
+      "hours": [
+        132,
+        0,
+        0,
+        0,
+        3,
+        210,
+        791,
+        2278,
+        6549,
+        10649,
+        10154,
+        8130,
+        8029,
+        8880,
+        9668,
+        9420,
+        10426,
+        12153,
+        14796,
+        16693,
+        12028,
+        7801,
+        4606,
+        1664
+      ],
+      "total": 155060,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          12542
+        ],
+        [
+          "Mantri Square Sampige Road",
+          7281
+        ],
+        [
+          "Yeshwantpur",
+          5603
+        ],
+        [
+          "Konanakunte Cross",
+          5447
+        ],
+        [
+          "Chickpete",
+          5189
+        ]
+      ]
+    },
+    {
+      "code": "SSFY",
+      "name": "Sandal Soap Factory",
+      "lon": 77.553986,
+      "lat": 13.014654,
+      "x": 777024.4626869777,
+      "y": 1440147.373367566,
+      "neighbors": 2,
+      "nearest_m": 922.5,
+      "cluster": 2,
+      "hours": [
+        329,
+        0,
+        0,
+        0,
+        10,
+        213,
+        913,
+        2453,
+        6069,
+        8930,
+        8419,
+        7601,
+        8827,
+        10200,
+        11942,
+        13621,
+        15887,
+        19197,
+        24425,
+        26788,
+        20213,
+        13432,
+        10974,
+        4741
+      ],
+      "total": 215184,
+      "top": [
+        [
+          "Dasarahalli",
+          13046
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          13014
+        ],
+        [
+          "Nagasandra",
+          10571
+        ],
+        [
+          "Jalahalli",
+          7774
+        ],
+        [
+          "Goraguntepalya",
+          7456
+        ]
+      ]
+    },
+    {
+      "code": "VWIA",
+      "name": "Seetharampalya",
+      "lon": 77.708786,
+      "lat": 12.980856,
+      "x": 793866.0439052942,
+      "y": 1436579.8969139482,
+      "neighbors": 3,
+      "nearest_m": 819.3,
+      "cluster": 3,
+      "hours": [
+        139,
+        0,
+        0,
+        0,
+        0,
+        128,
+        1141,
+        2102,
+        5008,
+        7921,
+        7742,
+        5430,
+        5336,
+        5635,
+        6000,
+        7429,
+        11097,
+        17331,
+        21268,
+        18715,
+        12270,
+        7640,
+        5084,
+        2169
+      ],
+      "total": 149585,
+      "top": [
+        [
+          "Krishnarajapura",
+          8760
+        ],
+        [
+          "Benniganahalli",
+          8359
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          7782
+        ],
+        [
+          "Garudacharpalya",
+          7128
+        ],
+        [
+          "Mahatma Gandhi Road",
+          6224
+        ]
+      ]
+    },
+    {
+      "code": "APTS",
+      "name": "Silk Institute",
+      "lon": 77.52995,
+      "lat": 12.86173,
+      "x": 774583.2484693832,
+      "y": 1423195.1395988308,
+      "neighbors": 1,
+      "nearest_m": 1410.7,
+      "cluster": 0,
+      "hours": [
+        42,
+        0,
+        0,
+        0,
+        2,
+        188,
+        838,
+        3026,
+        7875,
+        12419,
+        12205,
+        9668,
+        8351,
+        7033,
+        7122,
+        6683,
+        8264,
+        8744,
+        9779,
+        8547,
+        6039,
+        3750,
+        1915,
+        530
+      ],
+      "total": 123020,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          16859
+        ],
+        [
+          "Banashankari",
+          6335
+        ],
+        [
+          "Jayanagar",
+          6015
+        ],
+        [
+          "Konanakunte Cross",
+          5908
+        ],
+        [
+          "Chickpete",
+          5286
+        ]
+      ]
+    },
+    {
+      "code": "CKBR",
+      "name": "Singasandra",
+      "lon": 77.644844,
+      "lat": 12.880818,
+      "x": 787039.1680353177,
+      "y": 1425433.545445972,
+      "neighbors": 2,
+      "nearest_m": 1179.4,
+      "cluster": 1,
+      "hours": [
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        21,
+        104,
+        567,
+        776,
+        678,
+        747,
+        966,
+        899,
+        790,
+        761,
+        735,
+        869,
+        1038,
+        956,
+        671,
+        481,
+        381,
+        109
+      ],
+      "total": 11560,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          959
+        ],
+        [
+          "Rashtreeya Vidyalaya Road",
+          735
+        ],
+        [
+          "Infosys Foundation Konappana Agrahara",
+          635
+        ],
+        [
+          "Delta Electronics Bommasandra",
+          545
+        ],
+        [
+          "Jayadeva Hospital",
+          475
+        ]
+      ]
+    },
+    {
+      "code": "MDVP",
+      "name": "Singayyanapalya",
+      "lon": 77.69272,
+      "lat": 12.996545,
+      "x": 792103.5794353036,
+      "y": 1438298.1373889965,
+      "neighbors": 1,
+      "nearest_m": 1237.5,
+      "cluster": 3,
+      "hours": [
+        173,
+        1,
+        0,
+        0,
+        0,
+        276,
+        1161,
+        2597,
+        6945,
+        12406,
+        9838,
+        6356,
+        5960,
+        5783,
+        5762,
+        6355,
+        8779,
+        12268,
+        14158,
+        15363,
+        12550,
+        9518,
+        7840,
+        2895
+      ],
+      "total": 146984,
+      "top": [
+        [
+          "Benniganahalli",
+          11896
+        ],
+        [
+          "Krishnarajapura",
+          11823
+        ],
+        [
+          "Indiranagar",
+          9207
+        ],
+        [
+          "Mahatma Gandhi Road",
+          7187
+        ],
+        [
+          "Hoodi",
+          6802
+        ]
+      ]
+    },
+    {
+      "code": "VSWA",
+      "name": "Sir M. Visvesvaraya Stn., Central College",
+      "lon": 77.58422,
+      "lat": 12.97452,
+      "x": 780350.9547258301,
+      "y": 1435738.1768759978,
+      "neighbors": 3,
+      "nearest_m": 931.3,
+      "cluster": 0,
+      "hours": [
+        25,
+        0,
+        0,
+        0,
+        3,
+        50,
+        401,
+        1429,
+        2901,
+        4654,
+        5878,
+        7371,
+        13655,
+        13685,
+        14810,
+        13789,
+        16419,
+        24248,
+        34406,
+        22140,
+        13879,
+        7528,
+        3012,
+        731
+      ],
+      "total": 201014,
+      "top": [
+        [
+          "Benniganahalli",
+          11454
+        ],
+        [
+          "Vijayanagar",
+          10625
+        ],
+        [
+          "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+          9509
+        ],
+        [
+          "Krantivira Sangolli Rayanna Railway Station",
+          9137
+        ],
+        [
+          "Sri Balagangadharanatha Swamiji Station, Hosahalli",
+          8987
+        ]
+      ]
+    },
+    {
+      "code": "SECE",
+      "name": "South End Circle",
+      "lon": 77.580055,
+      "lat": 12.938257,
+      "x": 779939.3877178067,
+      "y": 1431719.7395599121,
+      "neighbors": 3,
+      "nearest_m": 915.3,
+      "cluster": 0,
+      "hours": [
+        37,
+        0,
+        0,
+        0,
+        0,
+        176,
+        567,
+        1597,
+        4323,
+        5917,
+        5774,
+        5214,
+        6120,
+        8616,
+        11187,
+        8977,
+        12215,
+        12736,
+        15119,
+        19393,
+        11044,
+        5950,
+        3155,
+        951
+      ],
+      "total": 139068,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          10235
+        ],
+        [
+          "Konanakunte Cross",
+          8349
+        ],
+        [
+          "Mantri Square Sampige Road",
+          7057
+        ],
+        [
+          "Jaya Prakash Nagar",
+          4859
+        ],
+        [
+          "Chickpete",
+          4780
+        ]
+      ]
+    },
+    {
+      "code": "HSLI",
+      "name": "Sri Balagangadharanatha Swamiji Station, Hosahalli",
+      "lon": 77.54562,
+      "lat": 12.974293,
+      "x": 776161.1423819329,
+      "y": 1435670.9091306268,
+      "neighbors": 2,
+      "nearest_m": 964.8,
+      "cluster": 0,
+      "hours": [
+        44,
+        0,
+        0,
+        0,
+        4,
+        511,
+        1753,
+        5471,
+        15938,
+        26345,
+        26403,
+        13504,
+        9787,
+        8634,
+        7000,
+        6318,
+        6539,
+        7372,
+        8101,
+        7828,
+        6006,
+        4064,
+        2677,
+        917
+      ],
+      "total": 165216,
+      "top": [
+        [
+          "Sir M. Visvesvaraya Stn., Central College",
+          12056
+        ],
+        [
+          "Indiranagar",
+          9524
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          9113
+        ],
+        [
+          "Mahatma Gandhi Road",
+          8935
+        ],
+        [
+          "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+          8020
+        ]
+      ]
+    },
+    {
+      "code": "SSHP",
+      "name": "Sri Sathya Sai Hospital",
+      "lon": 77.72754,
+      "lat": 12.981195,
+      "x": 795901.5806700616,
+      "y": 1436639.1365041598,
+      "neighbors": 3,
+      "nearest_m": 580.8,
+      "cluster": 3,
+      "hours": [
+        134,
+        0,
+        0,
+        0,
+        1,
+        86,
+        509,
+        785,
+        1405,
+        1867,
+        2523,
+        3720,
+        4661,
+        5277,
+        6051,
+        7104,
+        12432,
+        19095,
+        26076,
+        21602,
+        13311,
+        7142,
+        2919,
+        998
+      ],
+      "total": 137698,
+      "top": [
+        [
+          "Kadugodi Tree Park",
+          34736
+        ],
+        [
+          "Whitefield (Kadugodi)",
+          17719
+        ],
+        [
+          "Benniganahalli",
+          7214
+        ],
+        [
+          "Krishnarajapura",
+          5345
+        ],
+        [
+          "Pattandur Agrahara",
+          4680
+        ]
+      ]
+    },
+    {
+      "code": "SPRU",
+      "name": "Srirampura",
+      "lon": 77.563194,
+      "lat": 12.996525,
+      "x": 778044.049296518,
+      "y": 1438150.7952849155,
+      "neighbors": 3,
+      "nearest_m": 718.3,
+      "cluster": 2,
+      "hours": [
+        36,
+        0,
+        0,
+        0,
+        1,
+        293,
+        889,
+        3246,
+        8220,
+        13461,
+        12085,
+        7186,
+        5787,
+        5750,
+        4878,
+        4895,
+        5203,
+        5646,
+        6533,
+        7027,
+        4952,
+        3430,
+        1759,
+        570
+      ],
+      "total": 101847,
+      "top": [
+        [
+          "Chickpete",
+          7400
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          5547
+        ],
+        [
+          "Jayanagar",
+          4295
+        ],
+        [
+          "National College",
+          4207
+        ],
+        [
+          "Krishna Rajendra Market",
+          4182
+        ]
+      ]
+    },
+    {
+      "code": "SVRD",
+      "name": "Swami Vivekananda Road",
+      "lon": 77.6449,
+      "lat": 12.985931,
+      "x": 786924.9482446869,
+      "y": 1437068.8272527305,
+      "neighbors": 2,
+      "nearest_m": 970.3,
+      "cluster": 0,
+      "hours": [
+        133,
+        0,
+        0,
+        0,
+        5,
+        530,
+        1537,
+        3456,
+        8743,
+        11838,
+        9982,
+        7602,
+        7220,
+        7090,
+        7004,
+        7924,
+        9974,
+        15974,
+        16896,
+        15263,
+        10236,
+        5159,
+        3083,
+        1223
+      ],
+      "total": 150872,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          8491
+        ],
+        [
+          "Benniganahalli",
+          8013
+        ],
+        [
+          "Mahatma Gandhi Road",
+          6637
+        ],
+        [
+          "Krishnarajapura",
+          5970
+        ],
+        [
+          "Indiranagar",
+          5707
+        ]
+      ]
+    },
+    {
+      "code": "TGTP",
+      "name": "Thalaghattapura",
+      "lon": 77.5384,
+      "lat": 12.87141,
+      "x": 775490.319361487,
+      "y": 1424275.5975141004,
+      "neighbors": 2,
+      "nearest_m": 958.7,
+      "cluster": 0,
+      "hours": [
+        12,
+        0,
+        0,
+        0,
+        0,
+        161,
+        475,
+        1526,
+        4496,
+        7085,
+        5915,
+        3745,
+        3250,
+        2665,
+        2569,
+        2491,
+        2799,
+        2589,
+        2922,
+        2869,
+        2031,
+        1303,
+        833,
+        366
+      ],
+      "total": 50102,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          4595
+        ],
+        [
+          "Banashankari",
+          3602
+        ],
+        [
+          "Konanakunte Cross",
+          3062
+        ],
+        [
+          "Jayanagar",
+          3060
+        ],
+        [
+          "Mantri Square Sampige Road",
+          1932
+        ]
+      ]
+    },
+    {
+      "code": "TTY",
+      "name": "Trinity",
+      "lon": 77.61702,
+      "lat": 12.973022,
+      "x": 783913.2149761769,
+      "y": 1435608.672542057,
+      "neighbors": 2,
+      "nearest_m": 1117.7,
+      "cluster": 0,
+      "hours": [
+        95,
+        0,
+        0,
+        0,
+        1,
+        139,
+        614,
+        1659,
+        3260,
+        4838,
+        4953,
+        4460,
+        5330,
+        6474,
+        7513,
+        7857,
+        10529,
+        19203,
+        37182,
+        43314,
+        23836,
+        9824,
+        5431,
+        1756
+      ],
+      "total": 198268,
+      "top": [
+        [
+          "Indiranagar",
+          10432
+        ],
+        [
+          "Benniganahalli",
+          10363
+        ],
+        [
+          "Baiyappanahalli",
+          10031
+        ],
+        [
+          "Krishnarajapura",
+          8694
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          7766
+        ]
+      ]
+    },
+    {
+      "code": "VJRH",
+      "name": "Vajarahalli",
+      "lon": 77.54474,
+      "lat": 12.877437,
+      "x": 776172.1979078115,
+      "y": 1424949.4986684937,
+      "neighbors": 2,
+      "nearest_m": 958.7,
+      "cluster": 0,
+      "hours": [
+        18,
+        0,
+        0,
+        0,
+        3,
+        242,
+        709,
+        2729,
+        8412,
+        11167,
+        9295,
+        6675,
+        5707,
+        5355,
+        4862,
+        4980,
+        5411,
+        5125,
+        5513,
+        5725,
+        4007,
+        2755,
+        1788,
+        683
+      ],
+      "total": 91161,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          8353
+        ],
+        [
+          "Banashankari",
+          5914
+        ],
+        [
+          "Konanakunte Cross",
+          5766
+        ],
+        [
+          "Jayanagar",
+          5391
+        ],
+        [
+          "South End Circle",
+          3951
+        ]
+      ]
+    },
+    {
+      "code": "VJN",
+      "name": "Vijayanagar",
+      "lon": 77.53741,
+      "lat": 12.970956,
+      "x": 775273.6281379941,
+      "y": 1435292.6745908267,
+      "neighbors": 2,
+      "nearest_m": 964.8,
+      "cluster": 0,
+      "hours": [
+        43,
+        0,
+        0,
+        0,
+        2,
+        840,
+        2236,
+        6570,
+        17290,
+        31210,
+        28658,
+        15302,
+        11857,
+        10336,
+        9395,
+        8037,
+        8230,
+        9064,
+        9234,
+        9370,
+        8287,
+        5784,
+        4081,
+        1324
+      ],
+      "total": 197150,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          18090
+        ],
+        [
+          "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+          12567
+        ],
+        [
+          "Mahatma Gandhi Road",
+          11200
+        ],
+        [
+          "Sir M. Visvesvaraya Stn., Central College",
+          10612
+        ],
+        [
+          "Krantivira Sangolli Rayanna Railway Station",
+          9222
+        ]
+      ]
+    },
+    {
+      "code": "WHTM",
+      "name": "Whitefield (Kadugodi)",
+      "lon": 77.75795,
+      "lat": 12.995743,
+      "x": 799185.5165160566,
+      "y": 1438285.1593545056,
+      "neighbors": 1,
+      "nearest_m": 1033.3,
+      "cluster": 3,
+      "hours": [
+        36,
+        0,
+        0,
+        0,
+        3,
+        453,
+        2419,
+        6825,
+        13799,
+        23303,
+        18025,
+        13290,
+        9409,
+        8421,
+        7127,
+        6421,
+        5630,
+        6831,
+        7201,
+        7624,
+        6250,
+        4321,
+        2638,
+        923
+      ],
+      "total": 150949,
+      "top": [
+        [
+          "Sri Sathya Sai Hospital",
+          18052
+        ],
+        [
+          "Pattandur Agrahara",
+          14841
+        ],
+        [
+          "Nallurahalli",
+          10168
+        ],
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          9045
+        ],
+        [
+          "Kundalahalli",
+          6954
+        ]
+      ]
+    },
+    {
+      "code": "PUTH",
+      "name": "Yelachenahalli",
+      "lon": 77.57012,
+      "lat": 12.89605,
+      "x": 778907.6481224674,
+      "y": 1427037.136460219,
+      "neighbors": 2,
+      "nearest_m": 1126.6,
+      "cluster": 0,
+      "hours": [
+        41,
+        0,
+        0,
+        0,
+        0,
+        509,
+        1328,
+        4421,
+        14507,
+        23816,
+        20189,
+        12462,
+        9462,
+        8412,
+        8274,
+        7843,
+        8683,
+        8645,
+        10365,
+        10292,
+        7342,
+        4933,
+        3255,
+        1125
+      ],
+      "total": 165904,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          16615
+        ],
+        [
+          "Banashankari",
+          7626
+        ],
+        [
+          "Chickpete",
+          6792
+        ],
+        [
+          "Mantri Square Sampige Road",
+          6774
+        ],
+        [
+          "Jayanagar",
+          6533
+        ]
+      ]
+    },
+    {
+      "code": "YPM",
+      "name": "Yeshwantpur",
+      "lon": 77.54987,
+      "lat": 13.023268,
+      "x": 776568.1783060003,
+      "y": 1441096.3347193282,
+      "neighbors": 2,
+      "nearest_m": 1053.0,
+      "cluster": 2,
+      "hours": [
+        618,
+        0,
+        0,
+        0,
+        404,
+        7141,
+        9727,
+        15132,
+        22911,
+        20280,
+        19911,
+        12333,
+        11067,
+        12314,
+        13376,
+        9608,
+        8594,
+        10401,
+        13325,
+        14586,
+        13736,
+        24044,
+        7894,
+        4290
+      ],
+      "total": 251692,
+      "top": [
+        [
+          "Nadaprabhu Kempegowda Station, Majestic",
+          27539
+        ],
+        [
+          "Banashankari",
+          11859
+        ],
+        [
+          "Rajajinagar",
+          9730
+        ],
+        [
+          "Konanakunte Cross",
+          9269
+        ],
+        [
+          "Dasarahalli",
+          8952
+        ]
+      ]
+    }
+  ],
+  "edges": [
+    [
+      "GREEN",
+      "Banashankari",
+      "Jaya Prakash Nagar"
+    ],
+    [
+      "GREEN",
+      "Banashankari",
+      "Rashtreeya Vidyalaya Road"
+    ],
+    [
+      "GREEN",
+      "Chickpete",
+      "Krishna Rajendra Market"
+    ],
+    [
+      "GREEN",
+      "Chickpete",
+      "Nadaprabhu Kempegowda Station, Majestic"
+    ],
+    [
+      "GREEN",
+      "Chikkabidarakallu",
+      "Madavara"
+    ],
+    [
+      "GREEN",
+      "Chikkabidarakallu",
+      "Manjunathanagara"
+    ],
+    [
+      "GREEN",
+      "Dasarahalli",
+      "Jalahalli"
+    ],
+    [
+      "GREEN",
+      "Dasarahalli",
+      "Nagasandra"
+    ],
+    [
+      "GREEN",
+      "Doddakallasandra",
+      "Konanakunte Cross"
+    ],
+    [
+      "GREEN",
+      "Doddakallasandra",
+      "Vajarahalli"
+    ],
+    [
+      "GREEN",
+      "Goraguntepalya",
+      "Peenya"
+    ],
+    [
+      "GREEN",
+      "Goraguntepalya",
+      "Yeshwantpur"
+    ],
+    [
+      "GREEN",
+      "Jalahalli",
+      "Peenya Industry"
+    ],
+    [
+      "GREEN",
+      "Jaya Prakash Nagar",
+      "Yelachenahalli"
+    ],
+    [
+      "GREEN",
+      "Jayanagar",
+      "Rashtreeya Vidyalaya Road"
+    ],
+    [
+      "GREEN",
+      "Jayanagar",
+      "South End Circle"
+    ],
+    [
+      "GREEN",
+      "Konanakunte Cross",
+      "Yelachenahalli"
+    ],
+    [
+      "GREEN",
+      "Krishna Rajendra Market",
+      "National College"
+    ],
+    [
+      "GREEN",
+      "Lalbagh",
+      "National College"
+    ],
+    [
+      "GREEN",
+      "Lalbagh",
+      "South End Circle"
+    ],
+    [
+      "GREEN",
+      "Mahakavi Kuvempu Road",
+      "Rajajinagar"
+    ],
+    [
+      "GREEN",
+      "Mahakavi Kuvempu Road",
+      "Srirampura"
+    ],
+    [
+      "GREEN",
+      "Mahalakshmi",
+      "Rajajinagar"
+    ],
+    [
+      "GREEN",
+      "Mahalakshmi",
+      "Sandal Soap Factory"
+    ],
+    [
+      "GREEN",
+      "Manjunathanagara",
+      "Nagasandra"
+    ],
+    [
+      "GREEN",
+      "Mantri Square Sampige Road",
+      "Nadaprabhu Kempegowda Station, Majestic"
+    ],
+    [
+      "GREEN",
+      "Mantri Square Sampige Road",
+      "Srirampura"
+    ],
+    [
+      "GREEN",
+      "Peenya",
+      "Peenya Industry"
+    ],
+    [
+      "GREEN",
+      "Sandal Soap Factory",
+      "Yeshwantpur"
+    ],
+    [
+      "GREEN",
+      "Silk Institute",
+      "Thalaghattapura"
+    ],
+    [
+      "GREEN",
+      "Thalaghattapura",
+      "Vajarahalli"
+    ],
+    [
+      "PURPLE",
+      "Attiguppe",
+      "Deepanjali Nagar"
+    ],
+    [
+      "PURPLE",
+      "Attiguppe",
+      "Vijayanagar"
+    ],
+    [
+      "PURPLE",
+      "Baiyappanahalli",
+      "Benniganahalli"
+    ],
+    [
+      "PURPLE",
+      "Baiyappanahalli",
+      "Swami Vivekananda Road"
+    ],
+    [
+      "PURPLE",
+      "Benniganahalli",
+      "Krishnarajapura"
+    ],
+    [
+      "PURPLE",
+      "Challaghatta",
+      "Kengeri"
+    ],
+    [
+      "PURPLE",
+      "Cubbon Park",
+      "Dr. B. R. Ambedkar Station, Vidhana Soudha"
+    ],
+    [
+      "PURPLE",
+      "Cubbon Park",
+      "Mahatma Gandhi Road"
+    ],
+    [
+      "PURPLE",
+      "Deepanjali Nagar",
+      "Mysore Road"
+    ],
+    [
+      "PURPLE",
+      "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+      "Sir M. Visvesvaraya Stn., Central College"
+    ],
+    [
+      "PURPLE",
+      "Garudacharpalya",
+      "Hoodi"
+    ],
+    [
+      "PURPLE",
+      "Garudacharpalya",
+      "Singayyanapalya"
+    ],
+    [
+      "PURPLE",
+      "Halasuru",
+      "Indiranagar"
+    ],
+    [
+      "PURPLE",
+      "Halasuru",
+      "Trinity"
+    ],
+    [
+      "PURPLE",
+      "Hoodi",
+      "Seetharampalya"
+    ],
+    [
+      "PURPLE",
+      "Hopefarm Channasandra",
+      "Kadugodi Tree Park"
+    ],
+    [
+      "PURPLE",
+      "Hopefarm Channasandra",
+      "Whitefield (Kadugodi)"
+    ],
+    [
+      "PURPLE",
+      "Indiranagar",
+      "Swami Vivekananda Road"
+    ],
+    [
+      "PURPLE",
+      "Jnanabharathi",
+      "Pattanagere"
+    ],
+    [
+      "PURPLE",
+      "Jnanabharathi",
+      "Rajarajeshwari Nagar"
+    ],
+    [
+      "PURPLE",
+      "Kadugodi Tree Park",
+      "Pattandur Agrahara"
+    ],
+    [
+      "PURPLE",
+      "Kengeri",
+      "Kengeri Bus Terminal"
+    ],
+    [
+      "PURPLE",
+      "Kengeri Bus Terminal",
+      "Pattanagere"
+    ],
+    [
+      "PURPLE",
+      "Krantivira Sangolli Rayanna Railway Station",
+      "Magadi Road"
+    ],
+    [
+      "PURPLE",
+      "Krantivira Sangolli Rayanna Railway Station",
+      "Nadaprabhu Kempegowda Station, Majestic"
+    ],
+    [
+      "PURPLE",
+      "Krishnarajapura",
+      "Singayyanapalya"
+    ],
+    [
+      "PURPLE",
+      "Kundalahalli",
+      "Nallurahalli"
+    ],
+    [
+      "PURPLE",
+      "Kundalahalli",
+      "Seetharampalya"
+    ],
+    [
+      "PURPLE",
+      "Magadi Road",
+      "Sri Balagangadharanatha Swamiji Station, Hosahalli"
+    ],
+    [
+      "PURPLE",
+      "Mahatma Gandhi Road",
+      "Trinity"
+    ],
+    [
+      "PURPLE",
+      "Mysore Road",
+      "Pantharapalya - Nayandahalli"
+    ],
+    [
+      "PURPLE",
+      "Nadaprabhu Kempegowda Station, Majestic",
+      "Sir M. Visvesvaraya Stn., Central College"
+    ],
+    [
+      "PURPLE",
+      "Nallurahalli",
+      "Sri Sathya Sai Hospital"
+    ],
+    [
+      "PURPLE",
+      "Pantharapalya - Nayandahalli",
+      "Rajarajeshwari Nagar"
+    ],
+    [
+      "PURPLE",
+      "Pattandur Agrahara",
+      "Sri Sathya Sai Hospital"
+    ],
+    [
+      "PURPLE",
+      "Sri Balagangadharanatha Swamiji Station, Hosahalli",
+      "Vijayanagar"
+    ],
+    [
+      "YELLOW",
+      "BTM Layout",
+      "Central Silk Board"
+    ],
+    [
+      "YELLOW",
+      "BTM Layout",
+      "Jayadeva Hospital"
+    ],
+    [
+      "YELLOW",
+      "Beratena Agrahara",
+      "Electronic City"
+    ],
+    [
+      "YELLOW",
+      "Beratena Agrahara",
+      "Hosa Road"
+    ],
+    [
+      "YELLOW",
+      "Biocon Hebbagodi",
+      "Delta Electronics Bommasandra"
+    ],
+    [
+      "YELLOW",
+      "Biocon Hebbagodi",
+      "Huskur Road"
+    ],
+    [
+      "YELLOW",
+      "Bommanahalli",
+      "Central Silk Board"
+    ],
+    [
+      "YELLOW",
+      "Bommanahalli",
+      "Hongasandra"
+    ],
+    [
+      "YELLOW",
+      "Electronic City",
+      "Infosys Foundation Konappana Agrahara"
+    ],
+    [
+      "YELLOW",
+      "Hongasandra",
+      "Kudlu Gate"
+    ],
+    [
+      "YELLOW",
+      "Hosa Road",
+      "Singasandra"
+    ],
+    [
+      "YELLOW",
+      "Huskur Road",
+      "Infosys Foundation Konappana Agrahara"
+    ],
+    [
+      "YELLOW",
+      "Jayadeva Hospital",
+      "Ragigudda"
+    ],
+    [
+      "YELLOW",
+      "Kudlu Gate",
+      "Singasandra"
+    ],
+    [
+      "YELLOW",
+      "Ragigudda",
+      "Rashtreeya Vidyalaya Road"
+    ]
+  ]
+}
